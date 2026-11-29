@@ -120,7 +120,9 @@ export function toProduct(item) {
     price: withTax,
     // compare_at is on the same basis as "amount"; bring it to the VAT-inclusive basis too
     was: compareAt > amount && amount > 0 ? Math.round(compareAt * (withTax / amount) * 100) / 100 : 0,
-    inStock: item.in_stock !== false
+    inStock: item.in_stock !== false,
+    // UAE time of the running Begad deal's end ('YYYY-MM-DD hh:mm:ss'), or ''
+    dealEndsAt: String(item.deal_ends_at || '')
   };
 }
 
@@ -524,6 +526,47 @@ export function notFoundHtml() {
 
 // ---------------------------------------------------------------- SEO
 
+// Delivery and returns are Begad's (checkout hands off to begad.ae), so the
+// structured data states the same terms Begad's own product page does:
+// AED 15 delivery below AED 100, free from AED 100 (begad.ae site settings
+// standard_delivery_fee / standard_free_delivery_min), and the product's own
+// return window from its Begad listing. Without these Search Console warned
+// "missing shippingDetails / hasMerchantReturnPolicy" (audit 2026-11-30).
+// If Begad's delivery rule changes, change these two numbers too.
+const DELIVERY_FEE = 15;
+const FREE_DELIVERY_FROM = 100;
+
+export function offerShippingDetails(price) {
+  return {
+    '@type': 'OfferShippingDetails',
+    shippingRate: { '@type': 'MonetaryAmount', value: (price >= FREE_DELIVERY_FROM ? 0 : DELIVERY_FEE).toFixed(2), currency: 'AED' },
+    shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'AE' },
+    deliveryTime: {
+      '@type': 'ShippingDeliveryTime',
+      handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
+      transitTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' }
+    }
+  };
+}
+
+// "Easy and Hassle Free Returns (7 Days)" / "Returns not allowed" (Begad's text) -> policy
+export function returnPolicyOf(text) {
+  const t = String(text || '');
+  if (/not allowed|non-returnable/i.test(t)) {
+    return { '@type': 'MerchantReturnPolicy', applicableCountry: 'AE', returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted' };
+  }
+  const days = Number((t.match(/(\d+)\s*day/i) || [])[1]) || 0;
+  if (!days) return undefined;
+  return {
+    '@type': 'MerchantReturnPolicy',
+    applicableCountry: 'AE',
+    returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+    merchantReturnDays: days,
+    returnMethod: 'https://schema.org/ReturnByMail',
+    returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility'
+  };
+}
+
 export function productJsonLd(p, details) {
   const images = details && details.images && details.images.length ? details.images : [p.image];
   return {
@@ -543,6 +586,9 @@ export function productJsonLd(p, details) {
       price: p.price.toFixed(2),
       availability: p.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
       itemCondition: 'https://schema.org/NewCondition',
+      priceValidUntil: /^\d{4}-\d{2}-\d{2}/.test(p.dealEndsAt || '') ? p.dealEndsAt.slice(0, 10) : undefined,
+      shippingDetails: offerShippingDetails(p.price),
+      hasMerchantReturnPolicy: returnPolicyOf(details && details.returns),
       seller: { '@type': 'Organization', name: 'VIDVIE UAE' }
     }
   };

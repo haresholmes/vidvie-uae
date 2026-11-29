@@ -53,7 +53,8 @@ async function fetchFeed() {
       amount_with_tax: item.price.amount_with_tax,
       compare_at_amount: item.price.compare_at_amount
     },
-    in_stock: item.in_stock
+    in_stock: item.in_stock,
+    deal_ends_at: item.deal_ends_at || ''
   }));
 }
 
