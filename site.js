@@ -562,8 +562,7 @@ export function returnPolicyOf(text) {
     applicableCountry: 'AE',
     returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
     merchantReturnDays: days,
-    returnMethod: 'https://schema.org/ReturnByMail',
-    returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility'
+    returnMethod: 'https://schema.org/ReturnByMail'
   };
 }
 
