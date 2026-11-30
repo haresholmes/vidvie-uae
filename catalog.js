@@ -16,7 +16,8 @@ const catalogProducts = [
    "amount_with_tax": 120,
    "compare_at_amount": 150
   },
-  "in_stock": false
+  "in_stock": false,
+  "deal_ends_at": ""
  },
  {
   "id": 10010958,
@@ -31,7 +32,8 @@ const catalogProducts = [
    "amount_with_tax": 19.77,
    "compare_at_amount": 25
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10010957,
@@ -46,7 +48,8 @@ const catalogProducts = [
    "amount_with_tax": 20.4,
    "compare_at_amount": 25
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10010956,
@@ -61,7 +64,8 @@ const catalogProducts = [
    "amount_with_tax": 15.75,
    "compare_at_amount": 20
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10010955,
@@ -76,7 +80,8 @@ const catalogProducts = [
    "amount_with_tax": 15.24,
    "compare_at_amount": 20
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10010954,
@@ -91,7 +96,8 @@ const catalogProducts = [
    "amount_with_tax": 27.9,
    "compare_at_amount": 35
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10010952,
@@ -106,7 +112,8 @@ const catalogProducts = [
    "amount_with_tax": 18.66,
    "compare_at_amount": 25
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10010951,
@@ -121,7 +128,8 @@ const catalogProducts = [
    "amount_with_tax": 25,
    "compare_at_amount": 40
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10009868,
@@ -136,7 +144,8 @@ const catalogProducts = [
    "amount_with_tax": 88.54,
    "compare_at_amount": 106.25
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10009867,
@@ -151,7 +160,8 @@ const catalogProducts = [
    "amount_with_tax": 75,
    "compare_at_amount": 110
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10009846,
@@ -166,7 +176,8 @@ const catalogProducts = [
    "amount_with_tax": 8.83,
    "compare_at_amount": 21.02
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10007323,
@@ -181,7 +192,8 @@ const catalogProducts = [
    "amount_with_tax": 18.04,
    "compare_at_amount": 21.65
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10007307,
@@ -196,7 +208,8 @@ const catalogProducts = [
    "amount_with_tax": 6.86,
    "compare_at_amount": 18.54
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10007059,
@@ -211,7 +224,8 @@ const catalogProducts = [
    "amount_with_tax": 22.13,
    "compare_at_amount": 26.56
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10006720,
@@ -226,7 +240,8 @@ const catalogProducts = [
    "amount_with_tax": 96.26,
    "compare_at_amount": 115.51
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002403,
@@ -241,7 +256,8 @@ const catalogProducts = [
    "amount_with_tax": 74.02,
    "compare_at_amount": 88.82
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002401,
@@ -256,7 +272,8 @@ const catalogProducts = [
    "amount_with_tax": 64.04,
    "compare_at_amount": 76.85
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002396,
@@ -271,7 +288,8 @@ const catalogProducts = [
    "amount_with_tax": 48.61,
    "compare_at_amount": 58.33
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002393,
@@ -286,7 +304,8 @@ const catalogProducts = [
    "amount_with_tax": 108.49,
    "compare_at_amount": 130.19
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002388,
@@ -301,7 +320,8 @@ const catalogProducts = [
    "amount_with_tax": 84,
    "compare_at_amount": 100.8
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002386,
@@ -316,7 +336,8 @@ const catalogProducts = [
    "amount_with_tax": 103.06,
    "compare_at_amount": 123.67
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002383,
@@ -331,7 +352,8 @@ const catalogProducts = [
    "amount_with_tax": 103.06,
    "compare_at_amount": 123.67
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002262,
@@ -346,7 +368,8 @@ const catalogProducts = [
    "amount_with_tax": 96.71,
    "compare_at_amount": 116.05
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002259,
@@ -361,7 +384,8 @@ const catalogProducts = [
    "amount_with_tax": 81.7,
    "compare_at_amount": 98.04
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002258,
@@ -376,7 +400,8 @@ const catalogProducts = [
    "amount_with_tax": 186.89,
    "compare_at_amount": 224.27
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002257,
@@ -391,7 +416,8 @@ const catalogProducts = [
    "amount_with_tax": 37.55,
    "compare_at_amount": 45.06
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002256,
@@ -406,7 +432,8 @@ const catalogProducts = [
    "amount_with_tax": 25.93,
    "compare_at_amount": 31.12
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002255,
@@ -421,7 +448,8 @@ const catalogProducts = [
    "amount_with_tax": 102.88,
    "compare_at_amount": 123.46
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002254,
@@ -436,7 +464,8 @@ const catalogProducts = [
    "amount_with_tax": 72.2,
    "compare_at_amount": 86.64
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002253,
@@ -451,7 +480,8 @@ const catalogProducts = [
    "amount_with_tax": 63.04,
    "compare_at_amount": 75.65
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002252,
@@ -466,7 +496,8 @@ const catalogProducts = [
    "amount_with_tax": 57.24,
    "compare_at_amount": 68.69
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002251,
@@ -481,7 +512,8 @@ const catalogProducts = [
    "amount_with_tax": 49.79,
    "compare_at_amount": 59.75
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002250,
@@ -496,7 +528,8 @@ const catalogProducts = [
    "amount_with_tax": 49.79,
    "compare_at_amount": 59.75
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002249,
@@ -511,7 +544,8 @@ const catalogProducts = [
    "amount_with_tax": 76.95,
    "compare_at_amount": 92.34
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002248,
@@ -526,7 +560,8 @@ const catalogProducts = [
    "amount_with_tax": 76.95,
    "compare_at_amount": 92.34
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002247,
@@ -541,7 +576,8 @@ const catalogProducts = [
    "amount_with_tax": 77.9,
    "compare_at_amount": 93.48
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002188,
@@ -556,7 +592,8 @@ const catalogProducts = [
    "amount_with_tax": 221.73,
    "compare_at_amount": 266.08
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002187,
@@ -571,7 +608,8 @@ const catalogProducts = [
    "amount_with_tax": 113.85,
    "compare_at_amount": 136.62
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002186,
@@ -586,7 +624,8 @@ const catalogProducts = [
    "amount_with_tax": 110.49,
    "compare_at_amount": 132.59
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002185,
@@ -601,7 +640,8 @@ const catalogProducts = [
    "amount_with_tax": 82.65,
    "compare_at_amount": 99.18
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002184,
@@ -616,7 +656,8 @@ const catalogProducts = [
    "amount_with_tax": 74.02,
    "compare_at_amount": 88.82
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002183,
@@ -631,7 +672,8 @@ const catalogProducts = [
    "amount_with_tax": 83,
    "compare_at_amount": 99.6
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002182,
@@ -646,7 +688,8 @@ const catalogProducts = [
    "amount_with_tax": 86.72,
    "compare_at_amount": 104.06
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002181,
@@ -661,7 +704,8 @@ const catalogProducts = [
    "amount_with_tax": 60.42,
    "compare_at_amount": 72.5
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002180,
@@ -676,7 +720,8 @@ const catalogProducts = [
    "amount_with_tax": 88.53,
    "compare_at_amount": 106.24
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002179,
@@ -691,7 +736,8 @@ const catalogProducts = [
    "amount_with_tax": 153.68,
    "compare_at_amount": 184.42
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002178,
@@ -706,7 +752,8 @@ const catalogProducts = [
    "amount_with_tax": 45.45,
    "compare_at_amount": 54.54
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002177,
@@ -721,7 +768,8 @@ const catalogProducts = [
    "amount_with_tax": 90.18,
    "compare_at_amount": 108.22
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002176,
@@ -736,7 +784,8 @@ const catalogProducts = [
    "amount_with_tax": 528.68,
    "compare_at_amount": 634.42
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002175,
@@ -751,7 +800,8 @@ const catalogProducts = [
    "amount_with_tax": 90.25,
    "compare_at_amount": 108.3
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002174,
@@ -766,7 +816,8 @@ const catalogProducts = [
    "amount_with_tax": 52.44,
    "compare_at_amount": 62.93
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002173,
@@ -781,7 +832,8 @@ const catalogProducts = [
    "amount_with_tax": 54.69,
    "compare_at_amount": 65.63
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002172,
@@ -796,7 +848,8 @@ const catalogProducts = [
    "amount_with_tax": 268.19,
    "compare_at_amount": 321.83
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002055,
@@ -811,7 +864,8 @@ const catalogProducts = [
    "amount_with_tax": 81.7,
    "compare_at_amount": 98.04
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002054,
@@ -826,7 +880,8 @@ const catalogProducts = [
    "amount_with_tax": 37.55,
    "compare_at_amount": 45.06
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002053,
@@ -841,7 +896,8 @@ const catalogProducts = [
    "amount_with_tax": 78.09,
    "compare_at_amount": 93.71
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002052,
@@ -856,7 +912,8 @@ const catalogProducts = [
    "amount_with_tax": 80.46,
    "compare_at_amount": 96.55
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002051,
@@ -871,7 +928,8 @@ const catalogProducts = [
    "amount_with_tax": 97.61,
    "compare_at_amount": 117.13
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002050,
@@ -886,7 +944,8 @@ const catalogProducts = [
    "amount_with_tax": 89.46,
    "compare_at_amount": 107.35
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002049,
@@ -901,7 +960,8 @@ const catalogProducts = [
    "amount_with_tax": 110.32,
    "compare_at_amount": 132.38
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002048,
@@ -916,7 +976,8 @@ const catalogProducts = [
    "amount_with_tax": 76,
    "compare_at_amount": 91.2
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002047,
@@ -931,7 +992,8 @@ const catalogProducts = [
    "amount_with_tax": 112.58,
    "compare_at_amount": 135.1
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002046,
@@ -946,7 +1008,8 @@ const catalogProducts = [
    "amount_with_tax": 44.62,
    "compare_at_amount": 53.54
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002045,
@@ -961,7 +1024,8 @@ const catalogProducts = [
    "amount_with_tax": 47.53,
    "compare_at_amount": 57.04
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002044,
@@ -976,7 +1040,8 @@ const catalogProducts = [
    "amount_with_tax": 80,
    "compare_at_amount": 96.01
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002043,
@@ -991,7 +1056,8 @@ const catalogProducts = [
    "amount_with_tax": 146.61,
    "compare_at_amount": 175.93
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002042,
@@ -1006,7 +1072,8 @@ const catalogProducts = [
    "amount_with_tax": 221.01,
    "compare_at_amount": 265.21
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002041,
@@ -1021,7 +1088,8 @@ const catalogProducts = [
    "amount_with_tax": 103.96,
    "compare_at_amount": 124.75
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10002040,
@@ -1036,7 +1104,8 @@ const catalogProducts = [
    "amount_with_tax": 168.38,
    "compare_at_amount": 202.06
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001987,
@@ -1051,7 +1120,8 @@ const catalogProducts = [
    "amount_with_tax": 77.65,
    "compare_at_amount": 93.18
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001986,
@@ -1066,7 +1136,8 @@ const catalogProducts = [
    "amount_with_tax": 97.61,
    "compare_at_amount": 117.13
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001985,
@@ -1081,7 +1152,8 @@ const catalogProducts = [
    "amount_with_tax": 64.97,
    "compare_at_amount": 77.96
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001984,
@@ -1096,7 +1168,8 @@ const catalogProducts = [
    "amount_with_tax": 82.19,
    "compare_at_amount": 98.63
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001983,
@@ -1111,7 +1184,8 @@ const catalogProducts = [
    "amount_with_tax": 69.94,
    "compare_at_amount": 83.93
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001982,
@@ -1126,7 +1200,8 @@ const catalogProducts = [
    "amount_with_tax": 89.21,
    "compare_at_amount": 131.19
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001981,
@@ -1141,7 +1216,8 @@ const catalogProducts = [
    "amount_with_tax": 48.61,
    "compare_at_amount": 58.33
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001980,
@@ -1156,7 +1232,8 @@ const catalogProducts = [
    "amount_with_tax": 93.1,
    "compare_at_amount": 111.72
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001979,
@@ -1171,7 +1248,8 @@ const catalogProducts = [
    "amount_with_tax": 53.15,
    "compare_at_amount": 63.78
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001978,
@@ -1186,7 +1264,8 @@ const catalogProducts = [
    "amount_with_tax": 84.91,
    "compare_at_amount": 101.89
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001977,
@@ -1201,7 +1280,8 @@ const catalogProducts = [
    "amount_with_tax": 42.26,
    "compare_at_amount": 50.71
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001976,
@@ -1216,7 +1296,8 @@ const catalogProducts = [
    "amount_with_tax": 61.32,
    "compare_at_amount": 73.58
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001975,
@@ -1231,7 +1312,8 @@ const catalogProducts = [
    "amount_with_tax": 71.29,
    "compare_at_amount": 85.55
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001974,
@@ -1246,7 +1328,8 @@ const catalogProducts = [
    "amount_with_tax": 46.71,
    "compare_at_amount": 56.05
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001973,
@@ -1261,7 +1344,8 @@ const catalogProducts = [
    "amount_with_tax": 116.04,
    "compare_at_amount": 139.25
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001972,
@@ -1276,7 +1360,8 @@ const catalogProducts = [
    "amount_with_tax": 103.96,
    "compare_at_amount": 124.75
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001971,
@@ -1291,7 +1376,8 @@ const catalogProducts = [
    "amount_with_tax": 59.42,
    "compare_at_amount": 71.3
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001970,
@@ -1306,7 +1392,8 @@ const catalogProducts = [
    "amount_with_tax": 74.93,
    "compare_at_amount": 89.92
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001969,
@@ -1321,7 +1408,8 @@ const catalogProducts = [
    "amount_with_tax": 81.7,
    "compare_at_amount": 98.04
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001968,
@@ -1336,7 +1424,8 @@ const catalogProducts = [
    "amount_with_tax": 47.44,
    "compare_at_amount": 56.93
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001967,
@@ -1351,7 +1440,8 @@ const catalogProducts = [
    "amount_with_tax": 43.62,
    "compare_at_amount": 52.34
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001966,
@@ -1366,7 +1456,8 @@ const catalogProducts = [
    "amount_with_tax": 35,
    "compare_at_amount": 42
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001965,
@@ -1381,7 +1472,8 @@ const catalogProducts = [
    "amount_with_tax": 37.73,
    "compare_at_amount": 45.28
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001963,
@@ -1396,7 +1488,8 @@ const catalogProducts = [
    "amount_with_tax": 28.2,
    "compare_at_amount": 33.84
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001961,
@@ -1411,7 +1504,8 @@ const catalogProducts = [
    "amount_with_tax": 7.62,
    "compare_at_amount": 19.54
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001960,
@@ -1426,7 +1520,8 @@ const catalogProducts = [
    "amount_with_tax": 28.65,
    "compare_at_amount": 34.38
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001959,
@@ -1441,7 +1536,8 @@ const catalogProducts = [
    "amount_with_tax": 17.86,
    "compare_at_amount": 21.43
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001958,
@@ -1456,7 +1552,8 @@ const catalogProducts = [
    "amount_with_tax": 6.91,
    "compare_at_amount": 18.68
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001956,
@@ -1471,7 +1568,8 @@ const catalogProducts = [
    "amount_with_tax": 36.19,
    "compare_at_amount": 43.43
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001955,
@@ -1486,7 +1584,8 @@ const catalogProducts = [
    "amount_with_tax": 6.5,
    "compare_at_amount": 18.05
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001954,
@@ -1501,7 +1600,8 @@ const catalogProducts = [
    "amount_with_tax": 20.62,
    "compare_at_amount": 35.55
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001953,
@@ -1516,7 +1616,8 @@ const catalogProducts = [
    "amount_with_tax": 25.04,
    "compare_at_amount": 30.05
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001952,
@@ -1531,7 +1632,8 @@ const catalogProducts = [
    "amount_with_tax": 37.45,
    "compare_at_amount": 44.94
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001950,
@@ -1546,7 +1648,8 @@ const catalogProducts = [
    "amount_with_tax": 19.21,
    "compare_at_amount": 23.05
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001949,
@@ -1561,7 +1664,8 @@ const catalogProducts = [
    "amount_with_tax": 40.91,
    "compare_at_amount": 49.09
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001947,
@@ -1576,7 +1680,8 @@ const catalogProducts = [
    "amount_with_tax": 11.97,
    "compare_at_amount": 24.93
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001946,
@@ -1591,7 +1696,8 @@ const catalogProducts = [
    "amount_with_tax": 16.68,
    "compare_at_amount": 20.02
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001945,
@@ -1606,7 +1712,8 @@ const catalogProducts = [
    "amount_with_tax": 65.94,
    "compare_at_amount": 79.13
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001944,
@@ -1621,7 +1728,8 @@ const catalogProducts = [
    "amount_with_tax": 18.59,
    "compare_at_amount": 22.31
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001942,
@@ -1636,7 +1744,8 @@ const catalogProducts = [
    "amount_with_tax": 16.68,
    "compare_at_amount": 20.02
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001941,
@@ -1651,7 +1760,8 @@ const catalogProducts = [
    "amount_with_tax": 44.89,
    "compare_at_amount": 53.87
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001940,
@@ -1666,7 +1776,8 @@ const catalogProducts = [
    "amount_with_tax": 16.45,
    "compare_at_amount": 30.47
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001939,
@@ -1681,7 +1792,8 @@ const catalogProducts = [
    "amount_with_tax": 32.02,
    "compare_at_amount": 38.42
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001938,
@@ -1696,7 +1808,8 @@ const catalogProducts = [
    "amount_with_tax": 69.49,
    "compare_at_amount": 83.39
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001937,
@@ -1711,7 +1824,8 @@ const catalogProducts = [
    "amount_with_tax": 20.32,
    "compare_at_amount": 24.38
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001936,
@@ -1726,7 +1840,8 @@ const catalogProducts = [
    "amount_with_tax": 22.58,
    "compare_at_amount": 27.1
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001934,
@@ -1741,7 +1856,8 @@ const catalogProducts = [
    "amount_with_tax": 21.58,
    "compare_at_amount": 25.9
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001933,
@@ -1756,7 +1872,8 @@ const catalogProducts = [
    "amount_with_tax": 47.45,
    "compare_at_amount": 56.94
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001932,
@@ -1771,7 +1888,8 @@ const catalogProducts = [
    "amount_with_tax": 17.62,
    "compare_at_amount": 21.14
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001931,
@@ -1786,7 +1904,8 @@ const catalogProducts = [
    "amount_with_tax": 32.11,
    "compare_at_amount": 38.53
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001930,
@@ -1801,7 +1920,8 @@ const catalogProducts = [
    "amount_with_tax": 17.05,
    "compare_at_amount": 20.46
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001929,
@@ -1816,7 +1936,8 @@ const catalogProducts = [
    "amount_with_tax": 29.56,
    "compare_at_amount": 35.47
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001928,
@@ -1831,7 +1952,8 @@ const catalogProducts = [
    "amount_with_tax": 25.04,
    "compare_at_amount": 30.05
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001927,
@@ -1846,7 +1968,8 @@ const catalogProducts = [
    "amount_with_tax": 82.18,
    "compare_at_amount": 98.62
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001926,
@@ -1861,7 +1984,8 @@ const catalogProducts = [
    "amount_with_tax": 22.4,
    "compare_at_amount": 26.88
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001925,
@@ -1876,7 +2000,8 @@ const catalogProducts = [
    "amount_with_tax": 40.35,
    "compare_at_amount": 48.42
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001924,
@@ -1891,7 +2016,8 @@ const catalogProducts = [
    "amount_with_tax": 38.19,
    "compare_at_amount": 45.83
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001923,
@@ -1906,7 +2032,8 @@ const catalogProducts = [
    "amount_with_tax": 44.81,
    "compare_at_amount": 53.77
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001922,
@@ -1921,7 +2048,8 @@ const catalogProducts = [
    "amount_with_tax": 17.18,
    "compare_at_amount": 20.62
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001921,
@@ -1936,7 +2064,8 @@ const catalogProducts = [
    "amount_with_tax": 18.32,
    "compare_at_amount": 21.98
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001920,
@@ -1951,7 +2080,8 @@ const catalogProducts = [
    "amount_with_tax": 54.79,
    "compare_at_amount": 65.75
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001919,
@@ -1966,7 +2096,8 @@ const catalogProducts = [
    "amount_with_tax": 20.02,
    "compare_at_amount": 24.02
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001918,
@@ -1981,7 +2112,8 @@ const catalogProducts = [
    "amount_with_tax": 18.41,
    "compare_at_amount": 22.09
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001917,
@@ -1996,7 +2128,8 @@ const catalogProducts = [
    "amount_with_tax": 6.86,
    "compare_at_amount": 18.54
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001916,
@@ -2011,7 +2144,8 @@ const catalogProducts = [
    "amount_with_tax": 16.49,
    "compare_at_amount": 19.79
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001915,
@@ -2026,7 +2160,8 @@ const catalogProducts = [
    "amount_with_tax": 18.58,
    "compare_at_amount": 22.3
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001914,
@@ -2041,7 +2176,8 @@ const catalogProducts = [
    "amount_with_tax": 21.66,
    "compare_at_amount": 25.99
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001913,
@@ -2056,7 +2192,8 @@ const catalogProducts = [
    "amount_with_tax": 21.58,
    "compare_at_amount": 25.9
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001912,
@@ -2071,7 +2208,8 @@ const catalogProducts = [
    "amount_with_tax": 22.76,
    "compare_at_amount": 27.31
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001910,
@@ -2086,7 +2224,8 @@ const catalogProducts = [
    "amount_with_tax": 77.65,
    "compare_at_amount": 93.18
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001909,
@@ -2101,7 +2240,8 @@ const catalogProducts = [
    "amount_with_tax": 60.32,
    "compare_at_amount": 72.38
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001907,
@@ -2116,7 +2256,8 @@ const catalogProducts = [
    "amount_with_tax": 38.19,
    "compare_at_amount": 45.83
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001906,
@@ -2131,7 +2272,8 @@ const catalogProducts = [
    "amount_with_tax": 39.54,
    "compare_at_amount": 47.45
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001905,
@@ -2146,7 +2288,8 @@ const catalogProducts = [
    "amount_with_tax": 39.54,
    "compare_at_amount": 47.45
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001904,
@@ -2161,7 +2304,8 @@ const catalogProducts = [
    "amount_with_tax": 112,
    "compare_at_amount": 125
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001903,
@@ -2176,7 +2320,8 @@ const catalogProducts = [
    "amount_with_tax": 46.34,
    "compare_at_amount": 55.61
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001902,
@@ -2191,7 +2336,8 @@ const catalogProducts = [
    "amount_with_tax": 74.47,
    "compare_at_amount": 89.36
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001901,
@@ -2206,7 +2352,8 @@ const catalogProducts = [
    "amount_with_tax": 49.98,
    "compare_at_amount": 59.98
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001900,
@@ -2221,7 +2368,8 @@ const catalogProducts = [
    "amount_with_tax": 34.55,
    "compare_at_amount": 41.46
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001899,
@@ -2236,7 +2384,8 @@ const catalogProducts = [
    "amount_with_tax": 67.22,
    "compare_at_amount": 80.66
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001898,
@@ -2251,7 +2400,8 @@ const catalogProducts = [
    "amount_with_tax": 48.16,
    "compare_at_amount": 57.79
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001897,
@@ -2266,7 +2416,8 @@ const catalogProducts = [
    "amount_with_tax": 59.51,
    "compare_at_amount": 71.41
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001896,
@@ -2281,7 +2432,8 @@ const catalogProducts = [
    "amount_with_tax": 48.8,
    "compare_at_amount": 58.56
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001884,
@@ -2296,7 +2448,8 @@ const catalogProducts = [
    "amount_with_tax": 75.05,
    "compare_at_amount": 90.06
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001881,
@@ -2311,7 +2464,8 @@ const catalogProducts = [
    "amount_with_tax": 55.88,
    "compare_at_amount": 67.06
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001880,
@@ -2326,7 +2480,8 @@ const catalogProducts = [
    "amount_with_tax": 39.63,
    "compare_at_amount": 47.56
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001879,
@@ -2341,7 +2496,8 @@ const catalogProducts = [
    "amount_with_tax": 65.86,
    "compare_at_amount": 79.03
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001878,
@@ -2356,7 +2512,8 @@ const catalogProducts = [
    "amount_with_tax": 25.93,
    "compare_at_amount": 31.12
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001876,
@@ -2371,7 +2528,8 @@ const catalogProducts = [
    "amount_with_tax": 44.9,
    "compare_at_amount": 53.88
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001875,
@@ -2386,7 +2544,8 @@ const catalogProducts = [
    "amount_with_tax": 43.62,
    "compare_at_amount": 52.34
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001874,
@@ -2401,7 +2560,8 @@ const catalogProducts = [
    "amount_with_tax": 93.99,
    "compare_at_amount": 112.79
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001873,
@@ -2416,7 +2576,8 @@ const catalogProducts = [
    "amount_with_tax": 72.21,
    "compare_at_amount": 86.65
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001872,
@@ -2431,7 +2592,8 @@ const catalogProducts = [
    "amount_with_tax": 76.29,
    "compare_at_amount": 91.55
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001869,
@@ -2446,7 +2608,8 @@ const catalogProducts = [
    "amount_with_tax": 109.41,
    "compare_at_amount": 131.29
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001867,
@@ -2461,7 +2624,8 @@ const catalogProducts = [
    "amount_with_tax": 77.2,
    "compare_at_amount": 92.64
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001866,
@@ -2476,7 +2640,8 @@ const catalogProducts = [
    "amount_with_tax": 62.22,
    "compare_at_amount": 74.66
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001865,
@@ -2491,7 +2656,8 @@ const catalogProducts = [
    "amount_with_tax": 77.2,
    "compare_at_amount": 92.64
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001864,
@@ -2506,7 +2672,8 @@ const catalogProducts = [
    "amount_with_tax": 73.56,
    "compare_at_amount": 88.27
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001862,
@@ -2521,7 +2688,8 @@ const catalogProducts = [
    "amount_with_tax": 282.71,
    "compare_at_amount": 339.25
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001860,
@@ -2536,7 +2704,8 @@ const catalogProducts = [
    "amount_with_tax": 25.12,
    "compare_at_amount": 30.14
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001859,
@@ -2551,7 +2720,8 @@ const catalogProducts = [
    "amount_with_tax": 24.56,
    "compare_at_amount": 29.47
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001858,
@@ -2566,7 +2736,8 @@ const catalogProducts = [
    "amount_with_tax": 9.28,
    "compare_at_amount": 21.58
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001857,
@@ -2581,7 +2752,8 @@ const catalogProducts = [
    "amount_with_tax": 372.54,
    "compare_at_amount": 447.05
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001856,
@@ -2596,7 +2768,8 @@ const catalogProducts = [
    "amount_with_tax": 33.19,
    "compare_at_amount": 39.83
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001855,
@@ -2611,7 +2784,8 @@ const catalogProducts = [
    "amount_with_tax": 28.65,
    "compare_at_amount": 34.38
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001854,
@@ -2626,7 +2800,8 @@ const catalogProducts = [
    "amount_with_tax": 65.86,
    "compare_at_amount": 79.03
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001853,
@@ -2641,7 +2816,8 @@ const catalogProducts = [
    "amount_with_tax": 52.25,
    "compare_at_amount": 62.7
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001852,
@@ -2656,7 +2832,8 @@ const catalogProducts = [
    "amount_with_tax": 118.48,
    "compare_at_amount": 142.18
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001851,
@@ -2671,7 +2848,8 @@ const catalogProducts = [
    "amount_with_tax": 21.36,
    "compare_at_amount": 36.82
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001850,
@@ -2686,7 +2864,8 @@ const catalogProducts = [
    "amount_with_tax": 37.04,
    "compare_at_amount": 44.45
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001849,
@@ -2701,7 +2880,8 @@ const catalogProducts = [
    "amount_with_tax": 54.96,
    "compare_at_amount": 65.95
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001848,
@@ -2716,7 +2896,8 @@ const catalogProducts = [
    "amount_with_tax": 70.85,
    "compare_at_amount": 85.02
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001847,
@@ -2731,7 +2912,8 @@ const catalogProducts = [
    "amount_with_tax": 33.66,
    "compare_at_amount": 40.39
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001770,
@@ -2746,7 +2928,8 @@ const catalogProducts = [
    "amount_with_tax": 45.26,
    "compare_at_amount": 68.58
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": "2026-11-30 23:59:00"
  },
  {
   "id": 10001735,
@@ -2761,7 +2944,8 @@ const catalogProducts = [
    "amount_with_tax": 123.02,
    "compare_at_amount": 147.62
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001730,
@@ -2776,7 +2960,8 @@ const catalogProducts = [
    "amount_with_tax": 61.33,
    "compare_at_amount": 73.6
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001728,
@@ -2791,7 +2976,8 @@ const catalogProducts = [
    "amount_with_tax": 22.76,
    "compare_at_amount": 27.31
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001586,
@@ -2806,7 +2992,8 @@ const catalogProducts = [
    "amount_with_tax": 82.18,
    "compare_at_amount": 98.62
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001575,
@@ -2821,7 +3008,8 @@ const catalogProducts = [
    "amount_with_tax": 32.11,
    "compare_at_amount": 38.53
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001572,
@@ -2836,7 +3024,8 @@ const catalogProducts = [
    "amount_with_tax": 39,
    "compare_at_amount": 125
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001561,
@@ -2851,7 +3040,8 @@ const catalogProducts = [
    "amount_with_tax": 23.85,
    "compare_at_amount": 28.62
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001023,
@@ -2866,7 +3056,8 @@ const catalogProducts = [
    "amount_with_tax": 43.7,
    "compare_at_amount": 52.44
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001022,
@@ -2881,7 +3072,8 @@ const catalogProducts = [
    "amount_with_tax": 26.75,
    "compare_at_amount": 32.1
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  },
  {
   "id": 10001021,
@@ -2896,6 +3088,7 @@ const catalogProducts = [
    "amount_with_tax": 90,
    "compare_at_amount": 110
   },
-  "in_stock": true
+  "in_stock": true,
+  "deal_ends_at": ""
  }
 ];
