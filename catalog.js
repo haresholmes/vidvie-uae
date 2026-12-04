@@ -182,9 +182,9 @@ const catalogProducts = [
  {
   "id": 10007323,
   "sku": "ELE1002201",
-  "name": "Vidvie Half In-Ear Wired Earphones with USB-C Plug, Type-C Headphones with Comfortable Fit for Android Phones and USB-C Devices, White, HS685T",
+  "name": "VIDVIE HS685T Half In-Ear Wired Earphones, USB-C Plug, 14mm Driver, In-Line Mic, 1.2m - White",
   "category": "Headphones",
-  "url": "https://begad.ae/product/vidvie-half-in-ear-wired-earphones-with-usb-c-plug-type-c-headphones-with-comfortable-fit-for-android-phones-and-usb-c-devices-white-hs685t",
+  "url": "https://begad.ae/product/vidvie-hs685t-half-in-ear-wired-earphones-usb-c-plug-14mm-driver-in-line-mic-1-2m-white",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012191813-6410.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012191813-6410.jpg",
   "price": {
@@ -198,9 +198,9 @@ const catalogProducts = [
  {
   "id": 10007307,
   "sku": "ELE1002187",
-  "name": "Vidvie 60W USB-C to USB-C Fast Charging Cable 2m, Long Type-C Charge and Data Sync Cord for Phones, Tablets and Laptops, Black, CB4038-2C&C",
+  "name": "VIDVIE CB4038 USB-C to USB-C Cable, 60W Fast Charging, 2m Braided, Aluminium Shell - Black",
   "category": "Cables",
-  "url": "https://begad.ae/product/vidvie-60w-usb-c-to-usb-c-fast-charging-cable-2m-long-type-c-charge-and-data-sync-cord-for-phones-tablets-and-laptops-black-cb4038-2c-c",
+  "url": "https://begad.ae/product/vidvie-cb4038-usb-c-to-usb-c-cable-60w-fast-charging-2m-braided-aluminium-shell-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012202402-3990.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012202402-3990.jpg",
   "price": {
@@ -310,9 +310,9 @@ const catalogProducts = [
  {
   "id": 10002388,
   "sku": "ELE1001375",
-  "name": "Vidvie Smart Sports Watch with Bluetooth Calling, HD Touch Display, Heart Rate, SpO2 and Sleep Monitoring, Sedentary Reminder, Multi-Sport Modes, Smart Notifications, Splash Resistant, Black, SW1620",
+  "name": "VIDVIE SW1620 Smart Watch with Bluetooth Calling, 2.1\" Screen - Black",
   "category": "Smart Watches",
-  "url": "https://begad.ae/product/vidvie-smart-sports-watch-with-bluetooth-calling-hd-touch-display-heart-rate-spo2-and-sleep-monitoring-sedentary-reminder-multi-sport-modes-smart-notifications-splash-resistant-black-sw1620",
+  "url": "https://begad.ae/product/vidvie-sw1620-smart-watch-with-bluetooth-calling-2-1-screen-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002388.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002388.jpg",
   "price": {
@@ -422,9 +422,9 @@ const catalogProducts = [
  {
   "id": 10002256,
   "sku": "ELE1001359",
-  "name": "Vidvie 3-in-1 Magnetic Stylus Pen, Universal Capacitive Touch Pen with Precision Tip for Tablets and Smartphones, Writing, Drawing and Note-Taking, White, AP07",
+  "name": "VIDVIE AP07 3-in-1 Magnetic Stylus Pen for Touch Screens, Pen + 2 Tips",
   "category": "Stylus Pens",
-  "url": "https://begad.ae/product/vidvie-3-in-1-magnetic-stylus-pen-universal-capacitive-touch-pen-with-precision-tip-for-tablets-and-smartphones-writing-drawing-and-note-taking-white-ap07",
+  "url": "https://begad.ae/product/vidvie-ap07-3-in-1-magnetic-stylus-pen-for-touch-screens-pen-2-tips",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017155822-5807.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017155822-5807.jpg",
   "price": {
@@ -486,9 +486,9 @@ const catalogProducts = [
  {
   "id": 10002252,
   "sku": "ELE1001355",
-  "name": "Vidvie 6-in-1 USB-C Hub Docking Station, Aluminum Alloy Multiport Adapter with HD Video Output, USB Ports, Memory Card Slots and Charging, Plug and Play for Laptops, Tablets and USB-C Phones, HUB03",
+  "name": "VIDVIE HUB03 6-in-1 USB-C Hub, 4K HDMI, 100W PD Charging, USB 3.0 5Gbps, USB 2.0, SD/TF Card Reader, Aluminium - Grey",
   "category": "USB Hubs & Docking",
-  "url": "https://begad.ae/product/vidvie-6-in-1-usb-c-hub-docking-station-aluminum-alloy-multiport-adapter-with-hd-video-output-usb-ports-memory-card-slots-and-charging-plug-and-play-for-laptops-tablets-and-usb-c-phones-hub03",
+  "url": "https://begad.ae/product/vidvie-hub03-6-in-1-usb-c-hub-4k-hdmi-100w-pd-charging-usb-3-0-5gbps-usb-2-0-sd-tf-card-reader-aluminium-grey",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260915172240-9325.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260915172240-9325.jpg",
   "price": {
@@ -838,9 +838,9 @@ const catalogProducts = [
  {
   "id": 10002172,
   "sku": "ELE1001334",
-  "name": "Vidvie Portable Bluetooth Party Speaker 60W with 2 Wireless Karaoke Microphones & Remote, Bluetooth 5.0, IPX6 Waterproof, 8000mAh Battery, 20H Playtime, TWS Pairing, AUX/USB/TF Card, Black - XL-SP908",
+  "name": "VIDVIE XL-SP908 60W Portable Bluetooth Party Speaker with 2 Wireless Microphones & Remote, IPX6, 8000mAh, 20H Playtime - Black",
   "category": "Bluetooth Speakers",
-  "url": "https://begad.ae/product/vidvie-portable-bluetooth-party-speaker-60w-with-2-wireless-karaoke-microphones-remote-bluetooth-5-0-ipx6-waterproof-8000mah-battery-20h-playtime-tws-pairing-aux-usb-tf-card-black-xl-sp908",
+  "url": "https://begad.ae/product/vidvie-xl-sp908-60w-portable-bluetooth-party-speaker-with-2-wireless-microphones-remote-ipx6-8000mah-20h-playtime-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261012_041528_54b6d24195.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261012_041528_54b6d24195.jpg",
   "price": {
@@ -1062,9 +1062,9 @@ const catalogProducts = [
  {
   "id": 10002042,
   "sku": "ELE1001320",
-  "name": "Vidvie Portable Wireless Bluetooth Speaker, Rechargeable Speaker with Clear Sound and Easy Controls for Home, Travel and Outdoor, SP920",
+  "name": "VIDVIE SP920 50W Portable Bluetooth Speaker, Bluetooth 5.3, 4000mAh Battery, 15H+ Playtime, Carry Handle - Black",
   "category": "Bluetooth Speakers",
-  "url": "https://begad.ae/product/vidvie-portable-wireless-bluetooth-speaker-rechargeable-speaker-with-clear-sound-and-easy-controls-for-home-travel-and-outdoor-sp920",
+  "url": "https://begad.ae/product/vidvie-sp920-50w-portable-bluetooth-speaker-bluetooth-5-3-4000mah-battery-15h-playtime-carry-handle-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002042.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002042.jpg",
   "price": {
@@ -1078,9 +1078,9 @@ const catalogProducts = [
  {
   "id": 10002041,
   "sku": "ELE1001319",
-  "name": "Vidvie Portable Wireless Bluetooth Speaker, Compact Rechargeable Speaker with Clear Balanced Sound for Home, Office, Travel and Outdoor, SP919",
+  "name": "VIDVIE SP919 30W Portable Bluetooth Speaker, Dual 15W Drivers, Bluetooth 5.3, 15H+ Playtime, Compact Cylinder Design - Black",
   "category": "Bluetooth Speakers",
-  "url": "https://begad.ae/product/vidvie-portable-wireless-bluetooth-speaker-compact-rechargeable-speaker-with-clear-balanced-sound-for-home-office-travel-and-outdoor-sp919",
+  "url": "https://begad.ae/product/vidvie-sp919-30w-portable-bluetooth-speaker-dual-15w-drivers-bluetooth-5-3-15h-playtime-compact-cylinder-design-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012180652-1333.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012180652-1333.png",
   "price": {
@@ -1110,9 +1110,9 @@ const catalogProducts = [
  {
   "id": 10001987,
   "sku": "ELE1001317",
-  "name": "Vidvie 15W Mini Portable Bluetooth Speaker, Compact Rechargeable Wireless Speaker with Clear Balanced Sound for Home, Travel and Outdoor, SP929",
+  "name": "VIDVIE SP929 15W Mini Portable Bluetooth Speaker, 360° Sound, IPX6, 12H Playtime, TWS Pairing, TF/AUX, Lanyard - Black",
   "category": "Bluetooth Speakers",
-  "url": "https://begad.ae/product/vidvie-15w-mini-portable-bluetooth-speaker-compact-rechargeable-wireless-speaker-with-clear-balanced-sound-for-home-travel-and-outdoor-sp929",
+  "url": "https://begad.ae/product/vidvie-sp929-15w-mini-portable-bluetooth-speaker-360-sound-ipx6-12h-playtime-tws-pairing-tf-aux-lanyard-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012180912-6007.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012180912-6007.jpg",
   "price": {
@@ -1126,9 +1126,9 @@ const catalogProducts = [
  {
   "id": 10001986,
   "sku": "ELE1001316",
-  "name": "Vidvie 40W Portable Bluetooth Speaker, Powerful Wireless Speaker with Enhanced Bass, Rechargeable Battery, for Home, Parties, Travel and Camping, Black, SP934",
+  "name": "VIDVIE SP934 40W Portable Bluetooth Speaker with RGB Lights, IPX6, Bluetooth 5.4, TWS, TF/USB Playback, Type-C - Black",
   "category": "Bluetooth Speakers",
-  "url": "https://begad.ae/product/vidvie-40w-portable-bluetooth-speaker-powerful-wireless-speaker-with-enhanced-bass-rechargeable-battery-for-home-parties-travel-and-camping-black-sp934",
+  "url": "https://begad.ae/product/vidvie-sp934-40w-portable-bluetooth-speaker-with-rgb-lights-ipx6-bluetooth-5-4-tws-tf-usb-playback-type-c-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172743-2896.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172743-2896.jpg",
   "price": {
@@ -1158,9 +1158,9 @@ const catalogProducts = [
  {
   "id": 10001984,
   "sku": "ELE1001314",
-  "name": "Vidvie 30W Mini Outdoor Bluetooth Speaker for Cycling, Portable Wireless Speaker with Clear Sound, Rechargeable Battery, for Bike, Travel and Outdoor Use, Black, SP933",
+  "name": "VIDVIE SP933 Mini Outdoor Bluetooth Speaker for Cycling, IPX6, FM, TF/USB",
   "category": "Bluetooth Speakers",
-  "url": "https://begad.ae/product/vidvie-30w-mini-outdoor-bluetooth-speaker-for-cycling-portable-wireless-speaker-with-clear-sound-rechargeable-battery-for-bike-travel-and-outdoor-use-black-sp933",
+  "url": "https://begad.ae/product/vidvie-sp933-mini-outdoor-bluetooth-speaker-for-cycling-ipx6-fm-tf-usb",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001984.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001984.jpg",
   "price": {
@@ -1174,9 +1174,9 @@ const catalogProducts = [
  {
   "id": 10001983,
   "sku": "ELE1001313",
-  "name": "Vidvie AI Translation Wireless Earbuds, TWS Bluetooth Earphones with Real-Time Two-Way Translation, ENC Noise-Reduction Mics, Touch Control and Charging Case, for Travel and Business, BT8014",
+  "name": "VIDVIE BT8014 AI Translation Earbuds, Real-Time Translation, Bluetooth 6.0, Ear Hooks, 7H - Black",
   "category": "Earbuds",
-  "url": "https://begad.ae/product/vidvie-ai-translation-wireless-earbuds-tws-bluetooth-earphones-with-real-time-two-way-translation-enc-noise-reduction-mics-touch-control-and-charging-case-for-travel-and-business-bt8014",
+  "url": "https://begad.ae/product/vidvie-bt8014-ai-translation-earbuds-real-time-translation-bluetooth-6-0-ear-hooks-7h-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172715-6546.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172715-6546.jpg",
   "price": {
@@ -1206,9 +1206,9 @@ const catalogProducts = [
  {
   "id": 10001981,
   "sku": "ELE1001311",
-  "name": "Vidvie In-Ear TWS Wireless Earbuds with ENC Noise Reduction, HD Sound, Touch Controls, Comfort-Fit Silicone Tips and Portable Charging Case, for Calls, Music and Workouts, BT8010",
+  "name": "VIDVIE BT8010 ENC Wireless Earbuds, Bluetooth 6.0, 13mm Drivers, Deep Bass, Transparent Case with Lanyard",
   "category": "Earbuds",
-  "url": "https://begad.ae/product/vidvie-in-ear-tws-wireless-earbuds-with-enc-noise-reduction-hd-sound-touch-controls-comfort-fit-silicone-tips-and-portable-charging-case-for-calls-music-and-workouts-bt8010",
+  "url": "https://begad.ae/product/vidvie-bt8010-enc-wireless-earbuds-bluetooth-6-0-13mm-drivers-deep-bass-transparent-case-with-lanyard",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012190004-6815.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012190004-6815.png",
   "price": {
@@ -1222,9 +1222,9 @@ const catalogProducts = [
  {
   "id": 10001980,
   "sku": "ELE1001310",
-  "name": "Vidvie Portable Wireless Bluetooth Speaker, Compact Rechargeable Speaker with Clear Balanced Sound and Easy Controls, for Home, Travel and Outdoor, SP926",
+  "name": "VIDVIE SP926 15W Portable Bluetooth Speaker, IPX5 Waterproof, Bluetooth 5.3, 1800mAh - Black",
   "category": "Bluetooth Speakers",
-  "url": "https://begad.ae/product/vidvie-portable-wireless-bluetooth-speaker-compact-rechargeable-speaker-with-clear-balanced-sound-and-easy-controls-for-home-travel-and-outdoor-sp926",
+  "url": "https://begad.ae/product/vidvie-sp926-15w-portable-bluetooth-speaker-ipx5-waterproof-bluetooth-5-3-1800mah-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012181724-3417.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012181724-3417.jpg",
   "price": {
@@ -1238,9 +1238,9 @@ const catalogProducts = [
  {
   "id": 10001979,
   "sku": "ELE1001309",
-  "name": "Vidvie ANC Wireless Earbuds with Hybrid ANC and ENC Noise Cancelling, 4-Mic Clear Calls, In-Ear TWS Bluetooth Earphones with Touch Controls and Charging Case, BT8009",
+  "name": "VIDVIE BT8009 ANC Wireless Earbuds, -30dB Noise Cancelling, 4-Mic ENC, Bluetooth 6.0, Digital Battery Display, 18H Total",
   "category": "Earbuds",
-  "url": "https://begad.ae/product/vidvie-anc-wireless-earbuds-with-hybrid-anc-and-enc-noise-cancelling-4-mic-clear-calls-in-ear-tws-bluetooth-earphones-with-touch-controls-and-charging-case-bt8009",
+  "url": "https://begad.ae/product/vidvie-bt8009-anc-wireless-earbuds-30db-noise-cancelling-4-mic-enc-bluetooth-6-0-digital-battery-display-18h-total",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012190151-9800.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012190151-9800.png",
   "price": {
@@ -1270,9 +1270,9 @@ const catalogProducts = [
  {
   "id": 10001977,
   "sku": "ELE1001307",
-  "name": "Vidvie Sleep Earbuds, Mini Bean In-Ear TWS Wireless Earphones for Side Sleepers with ENC Call Noise Reduction, Touch Controls and Charging Case, BT8008",
+  "name": "VIDVIE BT8008 Sleep Earbuds, Small Bean Design, ENC Calls, Bluetooth 5.4, 4H Playtime, Long Standby",
   "category": "Earbuds",
-  "url": "https://begad.ae/product/vidvie-sleep-earbuds-mini-bean-in-ear-tws-wireless-earphones-for-side-sleepers-with-enc-call-noise-reduction-touch-controls-and-charging-case-bt8008",
+  "url": "https://begad.ae/product/vidvie-bt8008-sleep-earbuds-small-bean-design-enc-calls-bluetooth-5-4-4h-playtime-long-standby",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012190305-7086.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012190305-7086.png",
   "price": {
@@ -1318,9 +1318,9 @@ const catalogProducts = [
  {
   "id": 10001974,
   "sku": "ELE1001304",
-  "name": "Vidvie Open-Ear Air Conduction Sports Headphones, Wireless Bluetooth Headset with Built-in Mic, Lightweight Wrap-Around Fit, Sweat Resistant, for Running, Cycling and Gym, BT871",
+  "name": "VIDVIE BT871 Air Conduction Sports Headphones, Open-Ear, 10H, Bluetooth 5.2",
   "category": "Headphones",
-  "url": "https://begad.ae/product/vidvie-open-ear-air-conduction-sports-headphones-wireless-bluetooth-headset-with-built-in-mic-lightweight-wrap-around-fit-sweat-resistant-for-running-cycling-and-gym-bt871",
+  "url": "https://begad.ae/product/vidvie-bt871-air-conduction-sports-headphones-open-ear-10h-bluetooth-5-2",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001974.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001974.jpg",
   "price": {
@@ -1350,9 +1350,9 @@ const catalogProducts = [
  {
   "id": 10001972,
   "sku": "ELE1001302",
-  "name": "Vidvie Gaming Headset with Detachable Microphone, 4 Connection Modes, Over-Ear Stereo Gaming Headphones with Cushioned Ear Cups for PC, Consoles and Phones, BBH2119",
+  "name": "VIDVIE BBH2119 Wireless Gaming Headset, 4 Modes (Bluetooth 6.0, 2.4G USB/Type-C, 3.5mm), 7.1 Surround, 50mm Drivers, Detachable Mic, 40H",
   "category": "Gaming Headsets",
-  "url": "https://begad.ae/product/vidvie-gaming-headset-with-detachable-microphone-4-connection-modes-over-ear-stereo-gaming-headphones-with-cushioned-ear-cups-for-pc-consoles-and-phones-bbh2119",
+  "url": "https://begad.ae/product/vidvie-bbh2119-wireless-gaming-headset-4-modes-bluetooth-6-0-2-4g-usb-type-c-3-5mm-7-1-surround-50mm-drivers-detachable-mic-40h",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012184657-5961.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012184657-5961.png",
   "price": {
@@ -1446,9 +1446,9 @@ const catalogProducts = [
  {
   "id": 10001966,
   "sku": "ELE1001296",
-  "name": "Vidvie TWS In-Ear Wireless Earbuds, Bluetooth Earphones with Clear Sound, Built-in Mic for Calls, Secure Comfortable Fit and Charging Case, BT890",
+  "name": "VIDVIE BT890 Wireless Earbuds, Bluetooth 5.4, 13mm Drivers, HD Calls, 6H Playtime, Type-C Case - Beige",
   "category": "Earbuds",
-  "url": "https://begad.ae/product/vidvie-tws-in-ear-wireless-earbuds-bluetooth-earphones-with-clear-sound-built-in-mic-for-calls-secure-comfortable-fit-and-charging-case-bt890",
+  "url": "https://begad.ae/product/vidvie-bt890-wireless-earbuds-bluetooth-5-4-13mm-drivers-hd-calls-6h-playtime-type-c-case-beige",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012185318-3869.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012185318-3869.jpg",
   "price": {
@@ -1526,9 +1526,9 @@ const catalogProducts = [
  {
   "id": 10001959,
   "sku": "AUT1000057",
-  "name": "Vidvie Car Phone Holder, Secure Hands-Free Smartphone Mount for Navigation and Calls, Easy Phone Placement and Removal, Compact Design, Fits Most Smartphones, HC1520",
+  "name": "VIDVIE HC1520 Magnetic Car Phone Holder, Compact Mini Mount - Black",
   "category": "Car Mounts",
-  "url": "https://begad.ae/product/vidvie-car-phone-holder-secure-hands-free-smartphone-mount-for-navigation-and-calls-easy-phone-placement-and-removal-compact-design-fits-most-smartphones-hc1520",
+  "url": "https://begad.ae/product/vidvie-hc1520-magnetic-car-phone-holder-compact-mini-mount-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001959.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001959.jpg",
   "price": {
@@ -1558,9 +1558,9 @@ const catalogProducts = [
  {
   "id": 10001956,
   "sku": "ELE1000790",
-  "name": "Vidvie In-Ear TWS Wireless Earbuds with Deep Bass, Bluetooth Earphones with Built-in Mic, Noise Isolating Fit and Charging Case, for Music, Calls and Workouts, BT8002",
+  "name": "VIDVIE BT8002 Wireless Earbuds, Bluetooth 6.0, 13mm Drivers, 30H with Case, Type-C - White",
   "category": "Earbuds",
-  "url": "https://begad.ae/product/vidvie-in-ear-tws-wireless-earbuds-with-deep-bass-bluetooth-earphones-with-built-in-mic-noise-isolating-fit-and-charging-case-for-music-calls-and-workouts-bt8002",
+  "url": "https://begad.ae/product/vidvie-bt8002-wireless-earbuds-bluetooth-6-0-13mm-drivers-30h-with-case-type-c-white",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172702-9951.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172702-9951.jpg",
   "price": {
@@ -1622,9 +1622,9 @@ const catalogProducts = [
  {
   "id": 10001952,
   "sku": "ELE1000786",
-  "name": "Vidvie In-Ear TWS Wireless Earbuds, HD Sound with Boosted Bass, Noise Isolation, Touch Controls, Silicone Ear Tips and Portable Charging Case, BT8000",
+  "name": "VIDVIE BT8000 Wireless Earbuds, Bluetooth 6.0, 13mm Drivers, 30H with Case, Type-C - White",
   "category": "Earbuds",
-  "url": "https://begad.ae/product/vidvie-in-ear-tws-wireless-earbuds-hd-sound-with-boosted-bass-noise-isolation-touch-controls-silicone-ear-tips-and-portable-charging-case-bt8000",
+  "url": "https://begad.ae/product/vidvie-bt8000-wireless-earbuds-bluetooth-6-0-13mm-drivers-30h-with-case-type-c-white",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195840_ef73d5083d.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195840_ef73d5083d.jpg",
   "price": {
@@ -1638,9 +1638,9 @@ const catalogProducts = [
  {
   "id": 10001950,
   "sku": "ELE1000784",
-  "name": "Vidvie Wired Earphones, Clear Sound Headphones with Comfortable Fit, Lightweight and Portable, Plug and Play for Phones and Audio Devices, HS669",
+  "name": "VIDVIE HS669 Wired Earphones with Mic, 3.5mm Jack, 14.2mm Drivers, 1.2m",
   "category": "Headphones",
-  "url": "https://begad.ae/product/vidvie-wired-earphones-clear-sound-headphones-with-comfortable-fit-lightweight-and-portable-plug-and-play-for-phones-and-audio-devices-hs669",
+  "url": "https://begad.ae/product/vidvie-hs669-wired-earphones-with-mic-3-5mm-jack-14-2mm-drivers-1-2m",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012191321-3264.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012191321-3264.png",
   "price": {
@@ -1686,9 +1686,9 @@ const catalogProducts = [
  {
   "id": 10001946,
   "sku": "ELE1000781",
-  "name": "Vidvie Half In-Ear Wired Earphones with Built-in Mic, Comfortable Lightweight Headset with Clear Sound for Music, Calls and Gaming, Plug and Play, HS662",
+  "name": "VIDVIE HS662 Half In-Ear Wired Earphones with Mic, 1.2m - White",
   "category": "Headphones",
-  "url": "https://begad.ae/product/vidvie-half-in-ear-wired-earphones-with-built-in-mic-comfortable-lightweight-headset-with-clear-sound-for-music-calls-and-gaming-plug-and-play-hs662",
+  "url": "https://begad.ae/product/vidvie-hs662-half-in-ear-wired-earphones-with-mic-1-2m-white",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195841_bdc60c2b81.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195841_bdc60c2b81.jpg",
   "price": {
@@ -1862,9 +1862,9 @@ const catalogProducts = [
  {
   "id": 10001933,
   "sku": "AUT1000051",
-  "name": "Vidvie Dual Port Fast Car Charger, USB-C PD and USB-A QC Car Adapter, Smart Auto-ID, 12V-24V for Cars and Trucks, Overheat and Short-Circuit Protection, CC548",
+  "name": "VIDVIE CC548 95W Car Charger, 2 USB-C + USB-A, 65W PD, PPS, QC 4+, 12-24V",
   "category": "Car Chargers",
-  "url": "https://begad.ae/product/vidvie-dual-port-fast-car-charger-usb-c-pd-and-usb-a-qc-car-adapter-smart-auto-id-12v-24v-for-cars-and-trucks-overheat-and-short-circuit-protection-cc548",
+  "url": "https://begad.ae/product/vidvie-cc548-95w-car-charger-2-usb-c-usb-a-65w-pd-pps-qc-4-12-24v",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001933.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001933.jpg",
   "price": {
@@ -1910,9 +1910,9 @@ const catalogProducts = [
  {
   "id": 10001930,
   "sku": "ELE1000770",
-  "name": "Vidvie USB Type-C Charging and Data Cable, Durable Charge and Sync Cord for Android Phones, Tablets and Power Banks, CB4057T",
+  "name": "VIDVIE CB4057T USB to Type-C Cable, 3A Fast Charging, 48-Strand Braided, 1m - Black",
   "category": "Cables",
-  "url": "https://begad.ae/product/vidvie-usb-type-c-charging-and-data-cable-durable-charge-and-sync-cord-for-android-phones-tablets-and-power-banks-cb4057t",
+  "url": "https://begad.ae/product/vidvie-cb4057t-usb-to-type-c-cable-3a-fast-charging-48-strand-braided-1m-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916193016-5258.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260916193016-5258.jpg",
   "price": {
@@ -2038,9 +2038,9 @@ const catalogProducts = [
  {
   "id": 10001922,
   "sku": "ELE1000769",
-  "name": "Vidvie 60W USB-C to USB-C Fast Charging Cable, Type-C Power Delivery Data Cable for Phones, Tablets, Laptops and Power Banks, CB4050C&C",
+  "name": "VIDVIE CB4050C&C USB-C to USB-C Cable, 60W Fast Charge, 1m Silicone, White",
   "category": "Cables",
-  "url": "https://begad.ae/product/vidvie-60w-usb-c-to-usb-c-fast-charging-cable-type-c-power-delivery-data-cable-for-phones-tablets-laptops-and-power-banks-cb4050c-c",
+  "url": "https://begad.ae/product/vidvie-cb4050c-c-usb-c-to-usb-c-cable-60w-fast-charge-1m-silicone-white",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001922.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001922.jpg",
   "price": {
@@ -2054,9 +2054,9 @@ const catalogProducts = [
  {
   "id": 10001921,
   "sku": "ELE1000768",
-  "name": "Vidvie 30W USB-C to Lightning Fast Charging Cable, Type-C to iP Data Sync Cord for iPhone, iPad and AirPods, Durable Daily Charging Cable, CB4050C&i",
+  "name": "VIDVIE CB4050C&i USB-C to Lightning Cable, 30W Fast Charging, 1m Silicone",
   "category": "Cables",
-  "url": "https://begad.ae/product/vidvie-30w-usb-c-to-lightning-fast-charging-cable-type-c-to-ip-data-sync-cord-for-iphone-ipad-and-airpods-durable-daily-charging-cable-cb4050c-i",
+  "url": "https://begad.ae/product/vidvie-cb4050c-i-usb-c-to-lightning-cable-30w-fast-charging-1m-silicone",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195847_136e5ba48d.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195847_136e5ba48d.jpg",
   "price": {
@@ -2134,9 +2134,9 @@ const catalogProducts = [
  {
   "id": 10001916,
   "sku": "ELE1000763",
-  "name": "Vidvie 60W USB-C to USB-C Fast Charging Cable 1m, Type-C Power Delivery Data Cable with Durable PVC Build for Phones, Tablets, Laptops and Power Banks, CB4031C&C",
+  "name": "VIDVIE CB4031C&C USB-C to USB-C Cable, 60W Fast Charging, 1m - Black",
   "category": "Cables",
-  "url": "https://begad.ae/product/vidvie-60w-usb-c-to-usb-c-fast-charging-cable-1m-type-c-power-delivery-data-cable-with-durable-pvc-build-for-phones-tablets-laptops-and-power-banks-cb4031c-c",
+  "url": "https://begad.ae/product/vidvie-cb4031c-c-usb-c-to-usb-c-cable-60w-fast-charging-1m-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916194427-9366.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260916194427-9366.jpg",
   "price": {
@@ -2518,9 +2518,9 @@ const catalogProducts = [
  {
   "id": 10001876,
   "sku": "ELE1000733",
-  "name": "Vidvie HD04 DP high-definition Cable",
+  "name": "VIDVIE HD04 DisplayPort to DisplayPort Cable, 4K 60Hz, 2K 165Hz, Braided",
   "category": "Cables",
-  "url": "https://begad.ae/product/vidvie-hd04-dp-high-definition-cable",
+  "url": "https://begad.ae/product/vidvie-hd04-displayport-to-displayport-cable-4k-60hz-2k-165hz-braided",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102171951-9779.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102171951-9779.jpg",
   "price": {
@@ -3046,9 +3046,9 @@ const catalogProducts = [
  {
   "id": 10001023,
   "sku": "ELE1000228",
-  "name": "VIDVIE PLB177 30W GaN Fast Wall Charger with LED Power Display (USB-C PD + USB-A) – White",
+  "name": "VIDVIE PLB177 30W GaN Fast Charger, USB-C + USB-A, PD 3.0 / PPS / QC 3.0, Power Display",
   "category": "Wall Chargers",
-  "url": "https://begad.ae/product/vidvie-plb177-30w-gan-fast-wall-charger-with-led-power-display-usb-c-pd-usb-a-white",
+  "url": "https://begad.ae/product/vidvie-plb177-30w-gan-fast-charger-usb-c-usb-a-pd-3-0-pps-qc-3-0-power-display",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001023.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001023.jpg",
   "price": {
