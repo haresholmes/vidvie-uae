@@ -1142,9 +1142,9 @@ const catalogProducts = [
  {
   "id": 10001985,
   "sku": "ELE1001315",
-  "name": "Vidvie Open-Ear Wireless Earbuds, OWS Bluetooth Headphones with ENC Noise-Reduction Mics, Lightweight Comfortable Fit and Charging Case, for Calls, Work, Walking and Sports, BT882",
+  "name": "VIDVIE BT882 Open-Ear Wireless Earbuds, OWS Design, Bluetooth 5.3, 13mm Drivers, 6-7H Playtime, Type-C Case",
   "category": "Earbuds",
-  "url": "https://begad.ae/product/vidvie-open-ear-wireless-earbuds-ows-bluetooth-headphones-with-enc-noise-reduction-mics-lightweight-comfortable-fit-and-charging-case-for-calls-work-walking-and-sports-bt882",
+  "url": "https://begad.ae/product/vidvie-bt882-open-ear-wireless-earbuds-ows-design-bluetooth-5-3-13mm-drivers-6-7h-playtime-type-c-case",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172732-1736.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172732-1736.jpg",
   "price": {
@@ -1462,9 +1462,9 @@ const catalogProducts = [
  {
   "id": 10001965,
   "sku": "ELE1001295",
-  "name": "Vidvie Neckband Wireless Sports Earphones, Flexible Silicone Bluetooth Semi In-Ear Headphones with Built-in Mic, Lightweight, Rechargeable, for Workouts and Commuting, BT888",
+  "name": "VIDVIE BT888 Neckband Wireless Sports Earphones, Bluetooth 5.3, IPX5, 20H Music, Magnetic Earbuds, Liquid Silicone",
   "category": "Neckbands",
-  "url": "https://begad.ae/product/vidvie-neckband-wireless-sports-earphones-flexible-silicone-bluetooth-semi-in-ear-headphones-with-built-in-mic-lightweight-rechargeable-for-workouts-and-commuting-bt888",
+  "url": "https://begad.ae/product/vidvie-bt888-neckband-wireless-sports-earphones-bluetooth-5-3-ipx5-20h-music-magnetic-earbuds-liquid-silicone",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260804202053-8595.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260804202053-8595.jpg",
   "price": {
@@ -1734,9 +1734,9 @@ const catalogProducts = [
  {
   "id": 10001942,
   "sku": "ELE1000778",
-  "name": "Vidvie Wired Earphones, Clear Sound Headphones with Comfortable Fit, Lightweight and Portable, Plug and Play for Smartphones, HS653",
+  "name": "VIDVIE HS653 In-Ear Wired Earphones, 3.5mm Jack, 10mm Driver, 95dB, 1.2m Cable",
   "category": "Headphones",
-  "url": "https://begad.ae/product/vidvie-wired-earphones-clear-sound-headphones-with-comfortable-fit-lightweight-and-portable-plug-and-play-for-smartphones-hs653",
+  "url": "https://begad.ae/product/vidvie-hs653-in-ear-wired-earphones-3-5mm-jack-10mm-driver-95db-1-2m-cable",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012192012-8346.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012192012-8346.jpg",
   "price": {
@@ -1814,9 +1814,9 @@ const catalogProducts = [
  {
   "id": 10001937,
   "sku": "ELE1000774",
-  "name": "Vidvie 3-in-1 Multi Charging and Data Cable, One Cable with Multiple Connectors for Phones, Tablets and Power Banks, Durable for Home, Office and Travel, CB4022",
+  "name": "VIDVIE CB4022 3-in-1 Charging Cable, 5V/3A, Braided, Aluminium Shell, 1.2m - Black",
   "category": "Cables",
-  "url": "https://begad.ae/product/vidvie-3-in-1-multi-charging-and-data-cable-one-cable-with-multiple-connectors-for-phones-tablets-and-power-banks-durable-for-home-office-and-travel-cb4022",
+  "url": "https://begad.ae/product/vidvie-cb4022-3-in-1-charging-cable-5v-3a-braided-aluminium-shell-1-2m-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001937.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001937.jpg",
   "price": {
@@ -1830,9 +1830,9 @@ const catalogProducts = [
  {
   "id": 10001936,
   "sku": "ELE1000773",
-  "name": "Vidvie 36W USB-C to Lightning Fast Charging Cable with Built-in Phone Stand, Data Sync Cord for iPhone and iPad, Durable, CB4068C&i",
+  "name": "VIDVIE CB4068C&i USB-C to iPhone Cable with Phone Stand, 36W Fast Charging, Flat 48-Strand Braid, 1.5m",
   "category": "Cables",
-  "url": "https://begad.ae/product/vidvie-36w-usb-c-to-lightning-fast-charging-cable-with-built-in-phone-stand-data-sync-cord-for-iphone-and-ipad-durable-cb4068c-i",
+  "url": "https://begad.ae/product/vidvie-cb4068c-i-usb-c-to-iphone-cable-with-phone-stand-36w-fast-charging-flat-48-strand-braid-1-5m",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916192635-4626.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260916192635-4626.jpg",
   "price": {
@@ -1846,9 +1846,9 @@ const catalogProducts = [
  {
   "id": 10001934,
   "sku": "ELE1000772",
-  "name": "Vidvie 66W USB-C to USB-C Fast Charging Cable with Built-in Phone Stand, High-Speed Data Sync Cord for Phones, Tablets and Laptops, CB4068C&C",
+  "name": "VIDVIE CB4068C&C USB-C to USB-C Cable with Phone Stand, 66W Fast Charging, Flat 48-Strand Braid, 1.5m",
   "category": "Cables",
-  "url": "https://begad.ae/product/vidvie-66w-usb-c-to-usb-c-fast-charging-cable-with-built-in-phone-stand-high-speed-data-sync-cord-for-phones-tablets-and-laptops-cb4068c-c",
+  "url": "https://begad.ae/product/vidvie-cb4068c-c-usb-c-to-usb-c-cable-with-phone-stand-66w-fast-charging-flat-48-strand-braid-1-5m",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195845_78540ebfbe.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195845_78540ebfbe.jpg",
   "price": {
@@ -1990,9 +1990,9 @@ const catalogProducts = [
  {
   "id": 10001925,
   "sku": "AUT1000045",
-  "name": "Vidvie Wireless FM Transmitter and Fast Car Charger, Bluetooth Audio Receiver with Hands-Free Calling, LED Display and Dual USB Charging for 12V/24V Cars, FM05",
+  "name": "VIDVIE FM05 Bluetooth FM Transmitter & Car Charger, 35W USB-C PD + 30W USB-A, Hands-Free Calls, USB/TF Music - Black",
   "category": "Car Chargers",
-  "url": "https://begad.ae/product/vidvie-wireless-fm-transmitter-and-fast-car-charger-bluetooth-audio-receiver-with-hands-free-calling-led-display-and-dual-usb-charging-for-12v-24v-cars-fm05",
+  "url": "https://begad.ae/product/vidvie-fm05-bluetooth-fm-transmitter-car-charger-35w-usb-c-pd-30w-usb-a-hands-free-calls-usb-tf-music-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001925.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001925.jpg",
   "price": {
@@ -2902,9 +2902,9 @@ const catalogProducts = [
  {
   "id": 10001847,
   "sku": "HOM1000299",
-  "name": "Vidvie FN06 Rechargeable Handheld Fan, 3600mAh Battery, Digital LED Display, Adjustable Wind Speeds, White",
+  "name": "VIDVIE FN06 Portable Handheld Fan, 3600mAh Rechargeable, 100 Speed Levels, Up to 12H Use - White",
   "category": "Fans",
-  "url": "https://begad.ae/product/vidvie-fn06-rechargeable-handheld-fan-3600mah-battery-digital-led-display-adjustable-wind-speeds-white",
+  "url": "https://begad.ae/product/vidvie-fn06-portable-handheld-fan-3600mah-rechargeable-100-speed-levels-up-to-12h-use-white",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017173634-5213.png.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017173634-5213.png",
   "price": {
@@ -3030,9 +3030,9 @@ const catalogProducts = [
  {
   "id": 10001561,
   "sku": "ELE1000473",
-  "name": "VIDVIE CC549 30W Transparent Dual-Port Fast Car Charger with USB-C PD & USB-A",
+  "name": "VIDVIE CC549 Transparent Car Charger, 30W USB-C PD + 18W USB-A QC 3.0, Dual Port, 12-24V",
   "category": "Car Chargers",
-  "url": "https://begad.ae/product/vidvie-cc549-30w-transparent-dual-port-fast-car-charger-with-usb-c-pd-usb-a",
+  "url": "https://begad.ae/product/vidvie-cc549-transparent-car-charger-30w-usb-c-pd-18w-usb-a-qc-3-0-dual-port-12-24v",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001561.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001561.jpg",
   "price": {
