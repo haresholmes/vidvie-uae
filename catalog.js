@@ -470,9 +470,9 @@ const catalogProducts = [
  {
   "id": 10002253,
   "sku": "ELE1001356",
-  "name": "Vidvie 64GB USB 3.2 Flash Drive, High-Speed USB Memory Stick, Plug and Play for Laptop, PC, Smart TV and Car, Backward Compatible with USB 2.0, USB2608",
+  "name": "VIDVIE USB2608 64GB USB 3.2 Flash Drive, Zinc Alloy Body, Read up to 110MB/s - Silver",
   "category": "USB Flash Drives",
-  "url": "https://begad.ae/product/vidvie-64gb-usb-3-2-flash-drive-high-speed-usb-memory-stick-plug-and-play-for-laptop-pc-smart-tv-and-car-backward-compatible-with-usb-2-0-usb2608",
+  "url": "https://begad.ae/product/vidvie-usb2608-64gb-usb-3-2-flash-drive-zinc-alloy-body-read-up-to-110mb-s-silver",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260917043719-6980.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260917043719-6980.png",
   "price": {
@@ -908,9 +908,9 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124173326-7063.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261124173326-7063.jpg",
   "price": {
-   "amount": 80.46,
-   "amount_with_tax": 80.46,
-   "compare_at_amount": 96.55
+   "amount": 115,
+   "amount_with_tax": 115,
+   "compare_at_amount": 150
   },
   "in_stock": true,
   "deal_ends_at": ""
@@ -1750,9 +1750,9 @@ const catalogProducts = [
  {
   "id": 10001941,
   "sku": "AUT1000053",
-  "name": "Vidvie 15W Magnetic Wireless Charging Car Phone Holder, MagSafe Compatible Suction Mount for Dashboard and Windshield, 360° Adjustable, USB-C Input, HC1523",
+  "name": "VIDVIE HC1523 15W Magnetic Wireless Charging Car Holder, Air Vent Mount, Type-C Input - Black",
   "category": "Car Mounts",
-  "url": "https://begad.ae/product/vidvie-15w-magnetic-wireless-charging-car-phone-holder-magsafe-compatible-suction-mount-for-dashboard-and-windshield-360-adjustable-usb-c-input-hc1523",
+  "url": "https://begad.ae/product/vidvie-hc1523-15w-magnetic-wireless-charging-car-holder-air-vent-mount-type-c-input-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195844_0d5b3b9bf9.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195844_0d5b3b9bf9.jpg",
   "price": {
@@ -1926,9 +1926,9 @@ const catalogProducts = [
  {
   "id": 10001929,
   "sku": "AUT1000049",
-  "name": "Vidvie Dual USB-C Fast Car Charger, Two Type-C PD Ports Car Adapter for Phones, Tablets and GPS, Compact Design with Smart Protection, CC543",
+  "name": "VIDVIE CC543 Dual USB-C Car Charger with 1m 60W Type-C to Type-C Cable, 30W + 30W PD, PPS 33W, 12-24V - Grey",
   "category": "Car Chargers",
-  "url": "https://begad.ae/product/vidvie-dual-usb-c-fast-car-charger-two-type-c-pd-ports-car-adapter-for-phones-tablets-and-gps-compact-design-with-smart-protection-cc543",
+  "url": "https://begad.ae/product/vidvie-cc543-dual-usb-c-car-charger-with-1m-60w-type-c-to-type-c-cable-30w-30w-pd-pps-33w-12-24v-grey",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001929.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001929.jpg",
   "price": {
@@ -1974,9 +1974,9 @@ const catalogProducts = [
  {
   "id": 10001926,
   "sku": "AUT1000046",
-  "name": "Vidvie QC3.0 Aluminum Alloy Fast Car Charger, Dual USB Car Adapter with Smart Auto-ID, Heat-Resistant Metal Body and Safety Protection, CC536",
+  "name": "VIDVIE CC536 QC3.0 Fast Car Charger, 18W USB Port, Aluminium Alloy Shell, 12-24V - Grey",
   "category": "Car Chargers",
-  "url": "https://begad.ae/product/vidvie-qc3-0-aluminum-alloy-fast-car-charger-dual-usb-car-adapter-with-smart-auto-id-heat-resistant-metal-body-and-safety-protection-cc536",
+  "url": "https://begad.ae/product/vidvie-cc536-qc3-0-fast-car-charger-18w-usb-port-aluminium-alloy-shell-12-24v-grey",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001926.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001926.jpg",
   "price": {
@@ -2006,9 +2006,9 @@ const catalogProducts = [
  {
   "id": 10001924,
   "sku": "AUT1000044",
-  "name": "Vidvie In-Car Wireless FM Receiver, Bluetooth Audio Adapter with Hands-Free Calling, LED Display and Dual USB Charging for Cars Without Built-in Bluetooth, FM01",
+  "name": "VIDVIE FM01 In-Car Wireless Bluetooth Receiver, Bluetooth 5.0, Hands-Free Calls, TF Card up to 64GB, 12-24V - Black",
   "category": "Car Electronics",
-  "url": "https://begad.ae/product/vidvie-in-car-wireless-fm-receiver-bluetooth-audio-adapter-with-hands-free-calling-led-display-and-dual-usb-charging-for-cars-without-built-in-bluetooth-fm01",
+  "url": "https://begad.ae/product/vidvie-fm01-in-car-wireless-bluetooth-receiver-bluetooth-5-0-hands-free-calls-tf-card-up-to-64gb-12-24v-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001924.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001924.jpg",
   "price": {
@@ -2022,9 +2022,9 @@ const catalogProducts = [
  {
   "id": 10001923,
   "sku": "AUT1000043",
-  "name": "Vidvie Dual Port Car Charger, Compact Fast USB Car Adapter with Smart Auto-ID and Overheat, Overvoltage and Short-Circuit Protection for Phones and Tablets, CC528",
+  "name": "VIDVIE CC528 Dual USB Car Charger, 5V/2.4A, Aluminium Alloy + ABS, Compact, 12-24V - Blue",
   "category": "Car Chargers",
-  "url": "https://begad.ae/product/vidvie-dual-port-car-charger-compact-fast-usb-car-adapter-with-smart-auto-id-and-overheat-overvoltage-and-short-circuit-protection-for-phones-and-tablets-cc528",
+  "url": "https://begad.ae/product/vidvie-cc528-dual-usb-car-charger-5v-2-4a-aluminium-alloy-abs-compact-12-24v-blue",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001923.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001923.jpg",
   "price": {
@@ -2502,9 +2502,9 @@ const catalogProducts = [
  {
   "id": 10001878,
   "sku": "ELE1000735",
-  "name": "Vidvie MC03 Wireless Lavalier Microphone with Type-C Receiver, Smart Noise Cancelling, Plug & Play with No App Needed, Black",
+  "name": "VIDVIE MC03 Wireless Lavalier Microphone with Type-C Receiver, 2.4G, 20m Range, 4H Battery - Black",
   "category": "Microphones",
-  "url": "https://begad.ae/product/vidvie-mc03-wireless-lavalier-microphone-with-type-c-receiver-smart-noise-cancelling-plug-play-with-no-app-needed-black",
+  "url": "https://begad.ae/product/vidvie-mc03-wireless-lavalier-microphone-with-type-c-receiver-2-4g-20m-range-4h-battery-black",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260801192649-3641.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260801192649-3641.png",
   "price": {
@@ -3062,9 +3062,9 @@ const catalogProducts = [
  {
   "id": 10001022,
   "sku": "ELE1000227",
-  "name": "VIDVIE PLB182 30W GaN Fast Wall Charger USB-C PD & USB-A Dual Port - White",
+  "name": "VIDVIE PLB182 30W GaN Fast Wall Charger, USB-C PD 30W + USB-A 18W, PPS, Dual Port - White",
   "category": "Wall Chargers",
-  "url": "https://begad.ae/product/vidvie-plb182-30w-gan-fast-wall-charger-usb-c-pd-usb-a-dual-port-white",
+  "url": "https://begad.ae/product/vidvie-plb182-30w-gan-fast-wall-charger-usb-c-pd-30w-usb-a-18w-pps-dual-port-white",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012195301-7310.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012195301-7310.jpg",
   "price": {
