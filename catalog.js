@@ -2332,8 +2332,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017164505-6940.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017164505-6940.jpg",
   "price": {
-   "amount": 74.47,
-   "amount_with_tax": 74.47,
+   "amount": 49.25,
+   "amount_with_tax": 49.25,
    "compare_at_amount": 89.36
   },
   "in_stock": true,
