@@ -20,38 +20,6 @@ const catalogProducts = [
   "deal_ends_at": ""
  },
  {
-  "id": 10010958,
-  "sku": "ELE1002409",
-  "name": "Vidvie Wall Charger PLE282 Type-C & USB GaN Fast Charger (TC-IP) White",
-  "category": "Wall Chargers",
-  "url": "https://begad.ae/product/vidvie-wall-charger-ple282-type-c-usb-gan-fast-charger-tc-ip-white",
-  "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261109173922-1717.jpg.webp",
-  "image": "https://begad.ae/uploads/products/gallery-20261109173922-1717.jpg",
-  "price": {
-   "amount": 20.5,
-   "amount_with_tax": 20.5,
-   "compare_at_amount": 25
-  },
-  "in_stock": true,
-  "deal_ends_at": ""
- },
- {
-  "id": 10010957,
-  "sku": "ELE1002408",
-  "name": "Vidvie Wall Charger PLE282 Type-C & USB GaN Fast Charger (TC-TC) White",
-  "category": "Wall Chargers",
-  "url": "https://begad.ae/product/vidvie-wall-charger-ple282-type-c-usb-gan-fast-charger-tc-tc-white",
-  "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261109173641-4610.jpg.webp",
-  "image": "https://begad.ae/uploads/products/gallery-20261109173641-4610.jpg",
-  "price": {
-   "amount": 20.4,
-   "amount_with_tax": 20.4,
-   "compare_at_amount": 25
-  },
-  "in_stock": true,
-  "deal_ends_at": ""
- },
- {
   "id": 10010956,
   "sku": "ELE1002407",
   "name": "Vidvie Wall Charger PLE244 USB Charger (IP)",
@@ -92,9 +60,9 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261109155526-2950.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261109155526-2950.png",
   "price": {
-   "amount": 27.9,
-   "amount_with_tax": 27.9,
-   "compare_at_amount": 35
+   "amount": 35.54,
+   "amount_with_tax": 35.54,
+   "compare_at_amount": 42.65
   },
   "in_stock": true,
   "deal_ends_at": ""
@@ -2380,9 +2348,9 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001899.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001899.jpg",
   "price": {
-   "amount": 67.22,
-   "amount_with_tax": 67.22,
-   "compare_at_amount": 80.66
+   "amount": 79,
+   "amount_with_tax": 79,
+   "compare_at_amount": 94.8
   },
   "in_stock": true,
   "deal_ends_at": ""
@@ -2924,9 +2892,9 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124173455-5368.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261124173455-5368.jpg",
   "price": {
-   "amount": 68.58,
-   "amount_with_tax": 68.58,
-   "compare_at_amount": 82.3
+   "amount": 84.08,
+   "amount_with_tax": 84.08,
+   "compare_at_amount": 100.9
   },
   "in_stock": true,
   "deal_ends_at": ""
