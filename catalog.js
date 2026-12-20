@@ -7,7 +7,7 @@ const catalogProducts = [
   "id": 10030578,
   "sku": "ELE1003226",
   "name": "VIDVIE WB01 Waterproof Phone Pouch - Transparent",
-  "category": "Mobile Accessories",
+  "category": "Phone Cases & Covers",
   "url": "https://begad.ae/product/vidvie-wb01-waterproof-phone-pouch-transparent",
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261219_191000_b2e40edf6f.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261219_191000_b2e40edf6f.jpg",
