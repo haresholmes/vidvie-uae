@@ -124,8 +124,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261109152116-6856.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261109152116-6856.jpg",
   "price": {
-   "amount": 14,
-   "amount_with_tax": 14,
+   "amount": 22,
+   "amount_with_tax": 22,
    "compare_at_amount": 40
   },
   "in_stock": true,
@@ -140,12 +140,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261013195247-2348.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261013195247-2348.jpg",
   "price": {
-   "amount": 71,
-   "amount_with_tax": 71,
-   "compare_at_amount": 106.25
+   "amount": 63.9,
+   "amount_with_tax": 63.9,
+   "compare_at_amount": 71
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10009867,
@@ -220,8 +220,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102163551-7919.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102163551-7919.jpg",
   "price": {
-   "amount": 11,
-   "amount_with_tax": 11,
+   "amount": 20,
+   "amount_with_tax": 20,
    "compare_at_amount": 26.56
   },
   "in_stock": true,
@@ -236,12 +236,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10006720.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10006720.jpg",
   "price": {
-   "amount": 77.05,
-   "amount_with_tax": 77.05,
-   "compare_at_amount": 115.51
+   "amount": 69.35,
+   "amount_with_tax": 69.35,
+   "compare_at_amount": 77.05
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002403,
@@ -252,12 +252,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260915165907-8566.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260915165907-8566.jpg",
   "price": {
-   "amount": 58,
-   "amount_with_tax": 58,
-   "compare_at_amount": 88.82
+   "amount": 52.2,
+   "amount_with_tax": 52.2,
+   "compare_at_amount": 58
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002401,
@@ -284,8 +284,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172845-9630.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172845-9630.jpg",
   "price": {
-   "amount": 35,
-   "amount_with_tax": 35,
+   "amount": 36.5,
+   "amount_with_tax": 36.5,
    "compare_at_amount": 58.33
   },
   "in_stock": true,
@@ -300,12 +300,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172807-8604.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172807-8604.jpg",
   "price": {
-   "amount": 89,
-   "amount_with_tax": 89,
-   "compare_at_amount": 130.19
+   "amount": 75.65,
+   "amount_with_tax": 75.65,
+   "compare_at_amount": 89
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002388,
@@ -316,12 +316,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002388.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002388.jpg",
   "price": {
-   "amount": 67,
-   "amount_with_tax": 67,
-   "compare_at_amount": 100.8
+   "amount": 60.3,
+   "amount_with_tax": 60.3,
+   "compare_at_amount": 67
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002386,
@@ -332,12 +332,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260709171837-5043.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260709171837-5043.png",
   "price": {
-   "amount": 84,
-   "amount_with_tax": 84,
-   "compare_at_amount": 123.67
+   "amount": 71.4,
+   "amount_with_tax": 71.4,
+   "compare_at_amount": 84
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002383,
@@ -348,12 +348,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124173120-8532.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261124173120-8532.jpg",
   "price": {
-   "amount": 84,
-   "amount_with_tax": 84,
-   "compare_at_amount": 123.67
+   "amount": 71.4,
+   "amount_with_tax": 71.4,
+   "compare_at_amount": 84
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002262,
@@ -364,12 +364,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260810231910-9521.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260810231910-9521.jpg",
   "price": {
-   "amount": 78,
-   "amount_with_tax": 78,
-   "compare_at_amount": 116.05
+   "amount": 66.3,
+   "amount_with_tax": 66.3,
+   "compare_at_amount": 78
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002259,
@@ -396,12 +396,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002258.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002258.jpg",
   "price": {
-   "amount": 159.5,
-   "amount_with_tax": 159.5,
-   "compare_at_amount": 224.27
+   "amount": 143.55,
+   "amount_with_tax": 143.55,
+   "compare_at_amount": 159.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002257,
@@ -412,8 +412,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261019023451-2854.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261019023451-2854.jpg",
   "price": {
-   "amount": 25,
-   "amount_with_tax": 25,
+   "amount": 29.5,
+   "amount_with_tax": 29.5,
    "compare_at_amount": 45.06
   },
   "in_stock": true,
@@ -428,8 +428,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017155822-5807.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017155822-5807.jpg",
   "price": {
-   "amount": 14.5,
-   "amount_with_tax": 14.5,
+   "amount": 22.5,
+   "amount_with_tax": 22.5,
    "compare_at_amount": 31.12
   },
   "in_stock": true,
@@ -444,12 +444,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002255.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002255.jpg",
   "price": {
-   "amount": 84,
-   "amount_with_tax": 84,
-   "compare_at_amount": 123.46
+   "amount": 71.4,
+   "amount_with_tax": 71.4,
+   "compare_at_amount": 84
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002254,
@@ -508,8 +508,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_200116_c71185e897.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_200116_c71185e897.jpg",
   "price": {
-   "amount": 36,
-   "amount_with_tax": 36,
+   "amount": 37,
+   "amount_with_tax": 37,
    "compare_at_amount": 59.75
   },
   "in_stock": true,
@@ -524,8 +524,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261014202304-9635.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261014202304-9635.jpg",
   "price": {
-   "amount": 36,
-   "amount_with_tax": 36,
+   "amount": 37,
+   "amount_with_tax": 37,
    "compare_at_amount": 59.75
   },
   "in_stock": true,
@@ -588,12 +588,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102172049-1076.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102172049-1076.jpg",
   "price": {
-   "amount": 190.5,
-   "amount_with_tax": 190.5,
-   "compare_at_amount": 266.08
+   "amount": 161.93,
+   "amount_with_tax": 161.93,
+   "compare_at_amount": 190.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002187,
@@ -604,12 +604,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002187.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002187.jpg",
   "price": {
-   "amount": 93.5,
-   "amount_with_tax": 93.5,
-   "compare_at_amount": 136.62
+   "amount": 79.48,
+   "amount_with_tax": 79.48,
+   "compare_at_amount": 93.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002186,
@@ -620,12 +620,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102172119-2347.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102172119-2347.jpg",
   "price": {
-   "amount": 90.5,
-   "amount_with_tax": 90.5,
-   "compare_at_amount": 132.59
+   "amount": 76.93,
+   "amount_with_tax": 76.93,
+   "compare_at_amount": 90.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002185,
@@ -652,12 +652,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260915172859-3874.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260915172859-3874.jpg",
   "price": {
-   "amount": 58,
-   "amount_with_tax": 58,
-   "compare_at_amount": 88.82
+   "amount": 52.2,
+   "amount_with_tax": 52.2,
+   "compare_at_amount": 58
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002183,
@@ -668,12 +668,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260915170051-9767.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260915170051-9767.jpg",
   "price": {
-   "amount": 66,
-   "amount_with_tax": 66,
-   "compare_at_amount": 99.6
+   "amount": 59.4,
+   "amount_with_tax": 59.4,
+   "compare_at_amount": 66
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002182,
@@ -684,12 +684,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012180034-8062.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012180034-8062.png",
   "price": {
-   "amount": 69,
-   "amount_with_tax": 69,
-   "compare_at_amount": 104.06
+   "amount": 62.1,
+   "amount_with_tax": 62.1,
+   "compare_at_amount": 69
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002181,
@@ -716,12 +716,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012200007-1563.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012200007-1563.jpg",
   "price": {
-   "amount": 71,
-   "amount_with_tax": 71,
-   "compare_at_amount": 106.24
+   "amount": 63.9,
+   "amount_with_tax": 63.9,
+   "compare_at_amount": 71
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002179,
@@ -748,8 +748,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002178.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002178.jpg",
   "price": {
-   "amount": 32,
-   "amount_with_tax": 32,
+   "amount": 34.5,
+   "amount_with_tax": 34.5,
    "compare_at_amount": 54.54
   },
   "in_stock": true,
@@ -764,12 +764,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002177.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002177.jpg",
   "price": {
-   "amount": 72.5,
-   "amount_with_tax": 72.5,
-   "compare_at_amount": 108.22
+   "amount": 65.25,
+   "amount_with_tax": 65.25,
+   "compare_at_amount": 72.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002176,
@@ -812,8 +812,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012200652-2022.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012200652-2022.jpg",
   "price": {
-   "amount": 38.5,
-   "amount_with_tax": 38.5,
+   "amount": 39,
+   "amount_with_tax": 39,
    "compare_at_amount": 62.93
   },
   "in_stock": true,
@@ -876,8 +876,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261021123212-6589.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261021123212-6589.png",
   "price": {
-   "amount": 25,
-   "amount_with_tax": 25,
+   "amount": 29.5,
+   "amount_with_tax": 29.5,
    "compare_at_amount": 45.06
   },
   "in_stock": true,
@@ -892,12 +892,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261021123334-5372.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261021123334-5372.jpg",
   "price": {
-   "amount": 61.5,
-   "amount_with_tax": 61.5,
-   "compare_at_amount": 93.71
+   "amount": 55.35,
+   "amount_with_tax": 55.35,
+   "compare_at_amount": 61.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002052,
@@ -908,12 +908,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124173326-7063.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261124173326-7063.jpg",
   "price": {
-   "amount": 63.5,
-   "amount_with_tax": 63.5,
-   "compare_at_amount": 150
+   "amount": 57.15,
+   "amount_with_tax": 57.15,
+   "compare_at_amount": 63.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002051,
@@ -924,12 +924,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261021123443-5506.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261021123443-5506.png",
   "price": {
-   "amount": 79,
-   "amount_with_tax": 79,
-   "compare_at_amount": 117.13
+   "amount": 67.15,
+   "amount_with_tax": 67.15,
+   "compare_at_amount": 79
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002050,
@@ -940,12 +940,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261021123528-7296.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261021123528-7296.png",
   "price": {
-   "amount": 71.5,
-   "amount_with_tax": 71.5,
-   "compare_at_amount": 107.35
+   "amount": 64.35,
+   "amount_with_tax": 64.35,
+   "compare_at_amount": 71.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002049,
@@ -956,12 +956,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012175556-6235.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012175556-6235.jpg",
   "price": {
-   "amount": 90.5,
-   "amount_with_tax": 90.5,
-   "compare_at_amount": 132.38
+   "amount": 76.93,
+   "amount_with_tax": 76.93,
+   "compare_at_amount": 90.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002048,
@@ -988,12 +988,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012175410-8852.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012175410-8852.png",
   "price": {
-   "amount": 92.5,
-   "amount_with_tax": 92.5,
-   "compare_at_amount": 135.1
+   "amount": 78.63,
+   "amount_with_tax": 78.63,
+   "compare_at_amount": 92.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002046,
@@ -1004,8 +1004,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002046.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002046.jpg",
   "price": {
-   "amount": 31.5,
-   "amount_with_tax": 31.5,
+   "amount": 34,
+   "amount_with_tax": 34,
    "compare_at_amount": 53.54
   },
   "in_stock": true,
@@ -1020,8 +1020,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261021123726-3015.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261021123726-3015.png",
   "price": {
-   "amount": 34,
-   "amount_with_tax": 34,
+   "amount": 36,
+   "amount_with_tax": 36,
    "compare_at_amount": 57.04
   },
   "in_stock": true,
@@ -1036,12 +1036,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002044.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002044.jpg",
   "price": {
-   "amount": 63,
-   "amount_with_tax": 63,
-   "compare_at_amount": 96.01
+   "amount": 56.7,
+   "amount_with_tax": 56.7,
+   "compare_at_amount": 63
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002043,
@@ -1052,12 +1052,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012175150-6414.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012175150-6414.png",
   "price": {
-   "amount": 123,
-   "amount_with_tax": 123,
-   "compare_at_amount": 175.93
+   "amount": 98.4,
+   "amount_with_tax": 98.4,
+   "compare_at_amount": 123
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002042,
@@ -1084,12 +1084,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012180652-1333.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012180652-1333.png",
   "price": {
-   "amount": 85,
-   "amount_with_tax": 85,
-   "compare_at_amount": 124.75
+   "amount": 72.25,
+   "amount_with_tax": 72.25,
+   "compare_at_amount": 85
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10002040,
@@ -1100,12 +1100,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10002040.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10002040.jpg",
   "price": {
-   "amount": 142.5,
-   "amount_with_tax": 142.5,
-   "compare_at_amount": 202.06
+   "amount": 128.25,
+   "amount_with_tax": 128.25,
+   "compare_at_amount": 142.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001987,
@@ -1116,12 +1116,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012180912-6007.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012180912-6007.jpg",
   "price": {
-   "amount": 61,
-   "amount_with_tax": 61,
-   "compare_at_amount": 93.18
+   "amount": 54.9,
+   "amount_with_tax": 54.9,
+   "compare_at_amount": 61
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001986,
@@ -1132,12 +1132,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172743-2896.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172743-2896.jpg",
   "price": {
-   "amount": 79,
-   "amount_with_tax": 79,
-   "compare_at_amount": 117.13
+   "amount": 67.15,
+   "amount_with_tax": 67.15,
+   "compare_at_amount": 79
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001985,
@@ -1148,8 +1148,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172732-1736.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172732-1736.jpg",
   "price": {
-   "amount": 36,
-   "amount_with_tax": 36,
+   "amount": 37,
+   "amount_with_tax": 37,
    "compare_at_amount": 77.96
   },
   "in_stock": true,
@@ -1164,12 +1164,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001984.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001984.jpg",
   "price": {
-   "amount": 65,
-   "amount_with_tax": 65,
-   "compare_at_amount": 98.63
+   "amount": 58.5,
+   "amount_with_tax": 58.5,
+   "compare_at_amount": 65
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001983,
@@ -1196,12 +1196,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001982.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001982.jpg",
   "price": {
-   "amount": 109,
-   "amount_with_tax": 109,
-   "compare_at_amount": 157.43
+   "amount": 92.65,
+   "amount_with_tax": 92.65,
+   "compare_at_amount": 109
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001981,
@@ -1212,8 +1212,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012190004-6815.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012190004-6815.png",
   "price": {
-   "amount": 35,
-   "amount_with_tax": 35,
+   "amount": 36.5,
+   "amount_with_tax": 36.5,
    "compare_at_amount": 58.33
   },
   "in_stock": true,
@@ -1228,12 +1228,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012181724-3417.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012181724-3417.jpg",
   "price": {
-   "amount": 60.5,
-   "amount_with_tax": 60.5,
-   "compare_at_amount": 111.72
+   "amount": 54.45,
+   "amount_with_tax": 54.45,
+   "compare_at_amount": 60.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001979,
@@ -1244,8 +1244,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012190151-9800.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012190151-9800.png",
   "price": {
-   "amount": 39,
-   "amount_with_tax": 39,
+   "amount": 39.5,
+   "amount_with_tax": 39.5,
    "compare_at_amount": 63.78
   },
   "in_stock": true,
@@ -1260,12 +1260,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012181908-9519.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012181908-9519.png",
   "price": {
-   "amount": 67.5,
-   "amount_with_tax": 67.5,
-   "compare_at_amount": 101.89
+   "amount": 60.75,
+   "amount_with_tax": 60.75,
+   "compare_at_amount": 67.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001977,
@@ -1276,8 +1276,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012190305-7086.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012190305-7086.png",
   "price": {
-   "amount": 29.5,
-   "amount_with_tax": 29.5,
+   "amount": 32.5,
+   "amount_with_tax": 32.5,
    "compare_at_amount": 50.71
   },
   "in_stock": true,
@@ -1324,8 +1324,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001974.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001974.jpg",
   "price": {
-   "amount": 33.5,
-   "amount_with_tax": 33.5,
+   "amount": 35.5,
+   "amount_with_tax": 35.5,
    "compare_at_amount": 56.05
   },
   "in_stock": true,
@@ -1340,12 +1340,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012184527-9109.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012184527-9109.jpg",
   "price": {
-   "amount": 95.5,
-   "amount_with_tax": 95.5,
-   "compare_at_amount": 139.25
+   "amount": 81.18,
+   "amount_with_tax": 81.18,
+   "compare_at_amount": 95.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001972,
@@ -1356,12 +1356,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012184657-5961.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012184657-5961.png",
   "price": {
-   "amount": 85,
-   "amount_with_tax": 85,
-   "compare_at_amount": 124.75
+   "amount": 72.25,
+   "amount_with_tax": 72.25,
+   "compare_at_amount": 85
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001971,
@@ -1388,12 +1388,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124172847-4747.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261124172847-4747.jpg",
   "price": {
-   "amount": 58.5,
-   "amount_with_tax": 58.5,
-   "compare_at_amount": 89.92
+   "amount": 52.65,
+   "amount_with_tax": 52.65,
+   "compare_at_amount": 58.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001969,
@@ -1420,8 +1420,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260708175608-4426.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260708175608-4426.jpg",
   "price": {
-   "amount": 34,
-   "amount_with_tax": 34,
+   "amount": 35.5,
+   "amount_with_tax": 35.5,
    "compare_at_amount": 56.93
   },
   "in_stock": true,
@@ -1436,8 +1436,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012185156-2892.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012185156-2892.jpg",
   "price": {
-   "amount": 30.5,
-   "amount_with_tax": 30.5,
+   "amount": 33.5,
+   "amount_with_tax": 33.5,
    "compare_at_amount": 52.34
   },
   "in_stock": true,
@@ -1452,8 +1452,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012185318-3869.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012185318-3869.jpg",
   "price": {
-   "amount": 22.5,
-   "amount_with_tax": 22.5,
+   "amount": 28,
+   "amount_with_tax": 28,
    "compare_at_amount": 42
   },
   "in_stock": true,
@@ -1468,8 +1468,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260804202053-8595.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260804202053-8595.jpg",
   "price": {
-   "amount": 25,
-   "amount_with_tax": 25,
+   "amount": 29.5,
+   "amount_with_tax": 29.5,
    "compare_at_amount": 45.28
   },
   "in_stock": true,
@@ -1516,8 +1516,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260915171325-4939.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260915171325-4939.png",
   "price": {
-   "amount": 17,
-   "amount_with_tax": 17,
+   "amount": 24,
+   "amount_with_tax": 24,
    "compare_at_amount": 34.38
   },
   "in_stock": true,
@@ -1564,8 +1564,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172702-9951.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172702-9951.jpg",
   "price": {
-   "amount": 24,
-   "amount_with_tax": 24,
+   "amount": 28.5,
+   "amount_with_tax": 28.5,
    "compare_at_amount": 43.43
   },
   "in_stock": true,
@@ -1596,8 +1596,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195839_7613f40ca9.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195839_7613f40ca9.jpg",
   "price": {
-   "amount": 23,
-   "amount_with_tax": 23,
+   "amount": 28.5,
+   "amount_with_tax": 28.5,
    "compare_at_amount": 42.66
   },
   "in_stock": true,
@@ -1612,8 +1612,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012191444-5472.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012191444-5472.png",
   "price": {
-   "amount": 14,
-   "amount_with_tax": 14,
+   "amount": 21.5,
+   "amount_with_tax": 21.5,
    "compare_at_amount": 30.05
   },
   "in_stock": true,
@@ -1628,8 +1628,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195840_ef73d5083d.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195840_ef73d5083d.jpg",
   "price": {
-   "amount": 25,
-   "amount_with_tax": 25,
+   "amount": 29.5,
+   "amount_with_tax": 29.5,
    "compare_at_amount": 44.94
   },
   "in_stock": true,
@@ -1660,8 +1660,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260915043016-5119.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260915043016-5119.jpg",
   "price": {
-   "amount": 28,
-   "amount_with_tax": 28,
+   "amount": 31.5,
+   "amount_with_tax": 31.5,
    "compare_at_amount": 49.09
   },
   "in_stock": true,
@@ -1676,8 +1676,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102162938-7863.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102162938-7863.jpg",
   "price": {
-   "amount": 13.5,
-   "amount_with_tax": 13.5,
+   "amount": 21.5,
+   "amount_with_tax": 21.5,
    "compare_at_amount": 29.92
   },
   "in_stock": true,
@@ -1756,8 +1756,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195844_0d5b3b9bf9.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195844_0d5b3b9bf9.jpg",
   "price": {
-   "amount": 31.5,
-   "amount_with_tax": 31.5,
+   "amount": 34,
+   "amount_with_tax": 34,
    "compare_at_amount": 53.87
   },
   "in_stock": true,
@@ -1772,8 +1772,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916181520-7370.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260916181520-7370.jpg",
   "price": {
-   "amount": 18.5,
-   "amount_with_tax": 18.5,
+   "amount": 25,
+   "amount_with_tax": 25,
    "compare_at_amount": 36.56
   },
   "in_stock": true,
@@ -1788,8 +1788,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001939.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001939.jpg",
   "price": {
-   "amount": 14,
-   "amount_with_tax": 14,
+   "amount": 21.5,
+   "amount_with_tax": 21.5,
    "compare_at_amount": 38.42
   },
   "in_stock": true,
@@ -1836,8 +1836,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916192635-4626.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260916192635-4626.jpg",
   "price": {
-   "amount": 11.5,
-   "amount_with_tax": 11.5,
+   "amount": 20,
+   "amount_with_tax": 20,
    "compare_at_amount": 27.1
   },
   "in_stock": true,
@@ -1852,8 +1852,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195845_78540ebfbe.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195845_78540ebfbe.jpg",
   "price": {
-   "amount": 10.5,
-   "amount_with_tax": 10.5,
+   "amount": 19.5,
+   "amount_with_tax": 19.5,
    "compare_at_amount": 25.9
   },
   "in_stock": true,
@@ -1868,8 +1868,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001933.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001933.jpg",
   "price": {
-   "amount": 34,
-   "amount_with_tax": 34,
+   "amount": 35.5,
+   "amount_with_tax": 35.5,
    "compare_at_amount": 56.94
   },
   "in_stock": true,
@@ -1932,8 +1932,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001929.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001929.jpg",
   "price": {
-   "amount": 18,
-   "amount_with_tax": 18,
+   "amount": 24.5,
+   "amount_with_tax": 24.5,
    "compare_at_amount": 35.47
   },
   "in_stock": true,
@@ -1948,8 +1948,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261020164548-5666.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261020164548-5666.png",
   "price": {
-   "amount": 14,
-   "amount_with_tax": 14,
+   "amount": 21.5,
+   "amount_with_tax": 21.5,
    "compare_at_amount": 30.05
   },
   "in_stock": true,
@@ -1964,12 +1964,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260919003800-6581.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260919003800-6581.png",
   "price": {
-   "amount": 65,
-   "amount_with_tax": 65,
-   "compare_at_amount": 98.62
+   "amount": 58.5,
+   "amount_with_tax": 58.5,
+   "compare_at_amount": 65
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001926,
@@ -1980,8 +1980,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001926.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001926.jpg",
   "price": {
-   "amount": 11.5,
-   "amount_with_tax": 11.5,
+   "amount": 20,
+   "amount_with_tax": 20,
    "compare_at_amount": 26.88
   },
   "in_stock": true,
@@ -1996,8 +1996,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001925.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001925.jpg",
   "price": {
-   "amount": 27.5,
-   "amount_with_tax": 27.5,
+   "amount": 31.5,
+   "amount_with_tax": 31.5,
    "compare_at_amount": 48.42
   },
   "in_stock": true,
@@ -2012,8 +2012,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001924.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001924.jpg",
   "price": {
-   "amount": 25.5,
-   "amount_with_tax": 25.5,
+   "amount": 30,
+   "amount_with_tax": 30,
    "compare_at_amount": 45.83
   },
   "in_stock": true,
@@ -2028,8 +2028,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001923.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001923.jpg",
   "price": {
-   "amount": 31.5,
-   "amount_with_tax": 31.5,
+   "amount": 34,
+   "amount_with_tax": 34,
    "compare_at_amount": 53.77
   },
   "in_stock": true,
@@ -2172,8 +2172,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916195048-6991.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260916195048-6991.png",
   "price": {
-   "amount": 10.5,
-   "amount_with_tax": 10.5,
+   "amount": 19.5,
+   "amount_with_tax": 19.5,
    "compare_at_amount": 25.99
   },
   "in_stock": true,
@@ -2188,8 +2188,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916231936-9416.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260916231936-9416.jpg",
   "price": {
-   "amount": 10.5,
-   "amount_with_tax": 10.5,
+   "amount": 19.5,
+   "amount_with_tax": 19.5,
    "compare_at_amount": 25.9
   },
   "in_stock": true,
@@ -2204,8 +2204,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916204020-1920.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260916204020-1920.png",
   "price": {
-   "amount": 11.5,
-   "amount_with_tax": 11.5,
+   "amount": 20.5,
+   "amount_with_tax": 20.5,
    "compare_at_amount": 27.31
   },
   "in_stock": true,
@@ -2220,12 +2220,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012193446-1464.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012193446-1464.png",
   "price": {
-   "amount": 61,
-   "amount_with_tax": 61,
-   "compare_at_amount": 93.18
+   "amount": 54.9,
+   "amount_with_tax": 54.9,
+   "compare_at_amount": 61
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001909,
@@ -2233,8 +2233,8 @@ const catalogProducts = [
   "name": "Vidvie Global Universal Travel Adapter Charger, All-in-One International Plug Converter with USB Charging Ports for Phones, Tablets and Travel Devices, TA4404",
   "category": "Extensions & Plugs",
   "url": "https://begad.ae/product/vidvie-global-universal-travel-adapter-charger-all-in-one-international-plug-converter-with-usb-charging-ports-for-phones-tablets-and-travel-devices-ta4404",
-  "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916232233-8044.jpg.webp",
-  "image": "https://begad.ae/uploads/products/gallery-20260916232233-8044.jpg",
+  "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261222161812-5900.jpg.webp",
+  "image": "https://begad.ae/uploads/products/gallery-20261222161812-5900.jpg",
   "price": {
    "amount": 45.5,
    "amount_with_tax": 45.5,
@@ -2252,8 +2252,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260917024700-4866.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260917024700-4866.png",
   "price": {
-   "amount": 25.5,
-   "amount_with_tax": 25.5,
+   "amount": 30,
+   "amount_with_tax": 30,
    "compare_at_amount": 45.83
   },
   "in_stock": true,
@@ -2268,8 +2268,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260917024832-6355.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260917024832-6355.png",
   "price": {
-   "amount": 27,
-   "amount_with_tax": 27,
+   "amount": 31,
+   "amount_with_tax": 31,
    "compare_at_amount": 47.45
   },
   "in_stock": true,
@@ -2284,8 +2284,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124173650-1869.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261124173650-1869.jpg",
   "price": {
-   "amount": 27,
-   "amount_with_tax": 27,
+   "amount": 31,
+   "amount_with_tax": 31,
    "compare_at_amount": 47.45
   },
   "in_stock": true,
@@ -2316,8 +2316,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017155846-2000.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017155846-2000.jpg",
   "price": {
-   "amount": 33,
-   "amount_with_tax": 33,
+   "amount": 35,
+   "amount_with_tax": 35,
    "compare_at_amount": 55.61
   },
   "in_stock": true,
@@ -2348,8 +2348,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172623-4049.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172623-4049.jpg",
   "price": {
-   "amount": 36,
-   "amount_with_tax": 36,
+   "amount": 37.5,
+   "amount_with_tax": 37.5,
    "compare_at_amount": 59.98
   },
   "in_stock": true,
@@ -2364,8 +2364,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172611-5073.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172611-5073.jpg",
   "price": {
-   "amount": 22.5,
-   "amount_with_tax": 22.5,
+   "amount": 27.5,
+   "amount_with_tax": 27.5,
    "compare_at_amount": 41.46
   },
   "in_stock": true,
@@ -2396,8 +2396,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017172534-4463.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017172534-4463.jpg",
   "price": {
-   "amount": 34.5,
-   "amount_with_tax": 34.5,
+   "amount": 36,
+   "amount_with_tax": 36,
    "compare_at_amount": 57.79
   },
   "in_stock": true,
@@ -2428,8 +2428,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001896.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001896.jpg",
   "price": {
-   "amount": 28,
-   "amount_with_tax": 28,
+   "amount": 31.5,
+   "amount_with_tax": 31.5,
    "compare_at_amount": 58.56
   },
   "in_stock": true,
@@ -2476,8 +2476,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001880.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001880.jpg",
   "price": {
-   "amount": 19.5,
-   "amount_with_tax": 19.5,
+   "amount": 25.5,
+   "amount_with_tax": 25.5,
    "compare_at_amount": 47.56
   },
   "in_stock": true,
@@ -2508,8 +2508,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260801192649-3641.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260801192649-3641.png",
   "price": {
-   "amount": 14.5,
-   "amount_with_tax": 14.5,
+   "amount": 22.5,
+   "amount_with_tax": 22.5,
    "compare_at_amount": 31.12
   },
   "in_stock": true,
@@ -2524,8 +2524,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102171951-9779.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102171951-9779.jpg",
   "price": {
-   "amount": 21.5,
-   "amount_with_tax": 21.5,
+   "amount": 27,
+   "amount_with_tax": 27,
    "compare_at_amount": 53.88
   },
   "in_stock": true,
@@ -2540,8 +2540,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001875.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001875.jpg",
   "price": {
-   "amount": 30.5,
-   "amount_with_tax": 30.5,
+   "amount": 33.5,
+   "amount_with_tax": 33.5,
    "compare_at_amount": 52.34
   },
   "in_stock": true,
@@ -2556,12 +2556,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102173149-4014.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102173149-4014.jpg",
   "price": {
-   "amount": 76,
-   "amount_with_tax": 76,
-   "compare_at_amount": 112.79
+   "amount": 64.6,
+   "amount_with_tax": 64.6,
+   "compare_at_amount": 76
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001873,
@@ -2588,12 +2588,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124173552-8203.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261124173552-8203.jpg",
   "price": {
-   "amount": 60,
-   "amount_with_tax": 60,
-   "compare_at_amount": 91.55
+   "amount": 54,
+   "amount_with_tax": 54,
+   "compare_at_amount": 60
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001869,
@@ -2636,12 +2636,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001867.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001867.jpg",
   "price": {
-   "amount": 60.5,
-   "amount_with_tax": 60.5,
-   "compare_at_amount": 92.64
+   "amount": 54.45,
+   "amount_with_tax": 54.45,
+   "compare_at_amount": 60.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001866,
@@ -2668,12 +2668,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001865.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001865.jpg",
   "price": {
-   "amount": 60.5,
-   "amount_with_tax": 60.5,
-   "compare_at_amount": 92.64
+   "amount": 54.45,
+   "amount_with_tax": 54.45,
+   "compare_at_amount": 60.5
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001864,
@@ -2700,8 +2700,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102162902-3839.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102162902-3839.jpg",
   "price": {
-   "amount": 14,
-   "amount_with_tax": 14,
+   "amount": 22,
+   "amount_with_tax": 22,
    "compare_at_amount": 30.14
   },
   "in_stock": true,
@@ -2716,8 +2716,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102162830-7952.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102162830-7952.jpg",
   "price": {
-   "amount": 13.5,
-   "amount_with_tax": 13.5,
+   "amount": 21.5,
+   "amount_with_tax": 21.5,
    "compare_at_amount": 29.47
   },
   "in_stock": true,
@@ -2732,8 +2732,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102171822-4231.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102171822-4231.jpg",
   "price": {
-   "amount": 10.5,
-   "amount_with_tax": 10.5,
+   "amount": 19.5,
+   "amount_with_tax": 19.5,
    "compare_at_amount": 25.9
   },
   "in_stock": true,
@@ -2764,8 +2764,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102162609-9841.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102162609-9841.jpg",
   "price": {
-   "amount": 21,
-   "amount_with_tax": 21,
+   "amount": 27,
+   "amount_with_tax": 27,
    "compare_at_amount": 39.83
   },
   "in_stock": true,
@@ -2780,8 +2780,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102162757-2081.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102162757-2081.jpg",
   "price": {
-   "amount": 17,
-   "amount_with_tax": 17,
+   "amount": 24,
+   "amount_with_tax": 24,
    "compare_at_amount": 34.38
   },
   "in_stock": true,
@@ -2812,8 +2812,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001853.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001853.jpg",
   "price": {
-   "amount": 38,
-   "amount_with_tax": 38,
+   "amount": 38.5,
+   "amount_with_tax": 38.5,
    "compare_at_amount": 62.7
   },
   "in_stock": true,
@@ -2828,12 +2828,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124173621-9922.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261124173621-9922.jpg",
   "price": {
-   "amount": 98,
-   "amount_with_tax": 98,
-   "compare_at_amount": 142.18
+   "amount": 83.3,
+   "amount_with_tax": 83.3,
+   "compare_at_amount": 98
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001851,
@@ -2844,8 +2844,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261102162716-2102.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261102162716-2102.jpg",
   "price": {
-   "amount": 24.5,
-   "amount_with_tax": 24.5,
+   "amount": 29,
+   "amount_with_tax": 29,
    "compare_at_amount": 44.18
   },
   "in_stock": true,
@@ -2860,8 +2860,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017160030-4380.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017160030-4380.jpg",
   "price": {
-   "amount": 16.5,
-   "amount_with_tax": 16.5,
+   "amount": 23.5,
+   "amount_with_tax": 23.5,
    "compare_at_amount": 44.45
   },
   "in_stock": true,
@@ -2908,8 +2908,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017173634-5213.png.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017173634-5213.png",
   "price": {
-   "amount": 21.5,
-   "amount_with_tax": 21.5,
+   "amount": 27,
+   "amount_with_tax": 27,
    "compare_at_amount": 40.39
   },
   "in_stock": true,
@@ -2940,12 +2940,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017173645-6103.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017173645-6103.jpg",
   "price": {
-   "amount": 102,
-   "amount_with_tax": 102,
-   "compare_at_amount": 147.62
+   "amount": 86.7,
+   "amount_with_tax": 86.7,
+   "compare_at_amount": 102
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2026-12-31 23:59:00"
  },
  {
   "id": 10001730,
@@ -2972,8 +2972,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195902_5aaed119f6.jpg.webp",
   "image": "https://begad.ae/uploads/products/api/20261108_195902_5aaed119f6.jpg",
   "price": {
-   "amount": 11.5,
-   "amount_with_tax": 11.5,
+   "amount": 20.5,
+   "amount_with_tax": 20.5,
    "compare_at_amount": 27.31
   },
   "in_stock": true,
@@ -3004,8 +3004,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260917044332-9805.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260917044332-9805.jpg",
   "price": {
-   "amount": 20,
-   "amount_with_tax": 20,
+   "amount": 26,
+   "amount_with_tax": 26,
    "compare_at_amount": 38.53
   },
   "in_stock": true,
@@ -3036,8 +3036,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001561.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001561.jpg",
   "price": {
-   "amount": 12.5,
-   "amount_with_tax": 12.5,
+   "amount": 21,
+   "amount_with_tax": 21,
    "compare_at_amount": 28.62
   },
   "in_stock": true,
@@ -3052,8 +3052,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001023.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001023.jpg",
   "price": {
-   "amount": 20,
-   "amount_with_tax": 20,
+   "amount": 26,
+   "amount_with_tax": 26,
    "compare_at_amount": 52.44
   },
   "in_stock": true,
@@ -3068,8 +3068,8 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261012195301-7310.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261012195301-7310.jpg",
   "price": {
-   "amount": 15.5,
-   "amount_with_tax": 15.5,
+   "amount": 23,
+   "amount_with_tax": 23,
    "compare_at_amount": 32.1
   },
   "in_stock": true,
