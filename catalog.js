@@ -2692,22 +2692,6 @@ const catalogProducts = [
   "deal_ends_at": ""
  },
  {
-  "id": 10001862,
-  "sku": "ELE1000724",
-  "name": "VIDVIE TS004 Full HD Smart LED Projector with Autofocus & Auto Keystone Correction - Portable Home Theater Movie Projector - Grey",
-  "category": "Projectors",
-  "url": "https://begad.ae/product/vidvie-ts004-full-hd-smart-led-projector-with-autofocus-auto-keystone-correction-portable-home-theater-movie-projector-grey",
-  "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124173527-7891.jpg.webp",
-  "image": "https://begad.ae/uploads/products/gallery-20261124173527-7891.jpg",
-  "price": {
-   "amount": 245.5,
-   "amount_with_tax": 245.5,
-   "compare_at_amount": 339.25
-  },
-  "in_stock": true,
-  "deal_ends_at": ""
- },
- {
   "id": 10001860,
   "sku": "ELE1000722",
   "name": "Vidvie PLB176 USB & Type-C Fast Charger",
