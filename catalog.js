@@ -2964,38 +2964,6 @@ const catalogProducts = [
   "deal_ends_at": ""
  },
  {
-  "id": 10001728,
-  "sku": "ELE1000628",
-  "name": "VIDVIE WB01 Waterproof Phone Pouch, 30m Underwater, Touchscreen & Calls, Fits Phones up to 7.2 Inch - Black/Clear",
-  "category": "Phone Cases & Covers",
-  "url": "https://begad.ae/product/vidvie-wb01-waterproof-phone-pouch-30m-underwater-touchscreen-calls-fits-phones-up-to-7-2-inch-black-clear",
-  "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195902_5aaed119f6.jpg.webp",
-  "image": "https://begad.ae/uploads/products/api/20261108_195902_5aaed119f6.jpg",
-  "price": {
-   "amount": 20.5,
-   "amount_with_tax": 20.5,
-   "compare_at_amount": 27.31
-  },
-  "in_stock": true,
-  "deal_ends_at": ""
- },
- {
-  "id": 10001586,
-  "sku": "ELE1000497",
-  "name": "VIDVIE 4-in-1 60W Fast Car Charger with Dual Retractable Cables - CC539",
-  "category": "Car Chargers",
-  "url": "https://begad.ae/product/vidvie-4-in-1-60w-fast-car-charger-with-dual-retractable-cables-cc539",
-  "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001586.jpg.webp",
-  "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001586.jpg",
-  "price": {
-   "amount": 65,
-   "amount_with_tax": 65,
-   "compare_at_amount": 98.62
-  },
-  "in_stock": true,
-  "deal_ends_at": ""
- },
- {
   "id": 10001575,
   "sku": "ELE1000487",
   "name": "VIDVIE CC547 48W Car Charger, USB-C 30W + USB-A 18W, Fast Charging with Digital Voltage Display, 12-24V - Bronze",
