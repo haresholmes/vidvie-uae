@@ -1684,22 +1684,6 @@ const catalogProducts = [
   "deal_ends_at": ""
  },
  {
-  "id": 10001946,
-  "sku": "ELE1000781",
-  "name": "VIDVIE HS662 Half In-Ear Wired Earphones with Mic, 1.2m - White",
-  "category": "Headphones",
-  "url": "https://begad.ae/product/vidvie-hs662-half-in-ear-wired-earphones-with-mic-1-2m-white",
-  "thumb": "https://begad.ae/uploads/thumbs/w400/products/api/20261108_195841_bdc60c2b81.jpg.webp",
-  "image": "https://begad.ae/uploads/products/api/20261108_195841_bdc60c2b81.jpg",
-  "price": {
-   "amount": 6,
-   "amount_with_tax": 6,
-   "compare_at_amount": 20.02
-  },
-  "in_stock": true,
-  "deal_ends_at": ""
- },
- {
   "id": 10001945,
   "sku": "ELE1000780",
   "name": "VIDVIE HC1552 Foldable Neck Phone Holder, Magnetic Hands-Free Mount, 360° Rotation for Vlogging & POV Videos - Grey",
