@@ -572,12 +572,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260919004821-2681.png.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260919004821-2681.png",
   "price": {
-   "amount": 81.15,
-   "amount_with_tax": 81.15,
-   "compare_at_amount": 93.48
+   "amount": 47.88,
+   "amount_with_tax": 47.88,
+   "compare_at_amount": 81.15
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2027-01-09 12:29:00"
  },
  {
   "id": 10002188,
@@ -1692,12 +1692,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260916074403-9716.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260916074403-9716.jpg",
   "price": {
-   "amount": 65.3,
-   "amount_with_tax": 65.3,
-   "compare_at_amount": 79.13
+   "amount": 48.98,
+   "amount_with_tax": 48.98,
+   "compare_at_amount": 65.3
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2027-01-09 12:29:00"
  },
  {
   "id": 10001944,
@@ -2364,12 +2364,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001899.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001899.jpg",
   "price": {
-   "amount": 62.4,
-   "amount_with_tax": 62.4,
-   "compare_at_amount": 94.8
+   "amount": 49.92,
+   "amount_with_tax": 49.92,
+   "compare_at_amount": 62.4
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2027-01-09 12:29:00"
  },
  {
   "id": 10001898,
@@ -2476,12 +2476,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017155932-3411.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017155932-3411.jpg",
   "price": {
-   "amount": 71.1,
-   "amount_with_tax": 71.1,
-   "compare_at_amount": 79.03
+   "amount": 49.77,
+   "amount_with_tax": 49.77,
+   "compare_at_amount": 71.1
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2027-01-09 12:29:00"
  },
  {
   "id": 10001878,
@@ -2636,12 +2636,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20260928140000-10001866.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20260928140000-10001866.jpg",
   "price": {
-   "amount": 64.15,
-   "amount_with_tax": 64.15,
-   "compare_at_amount": 74.66
+   "amount": 44.91,
+   "amount_with_tax": 44.91,
+   "compare_at_amount": 64.15
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2027-01-09 12:29:00"
  },
  {
   "id": 10001865,
@@ -2860,12 +2860,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017160010-6092.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017160010-6092.jpg",
   "price": {
-   "amount": 59.55,
-   "amount_with_tax": 59.55,
-   "compare_at_amount": 65.95
+   "amount": 40.49,
+   "amount_with_tax": 40.49,
+   "compare_at_amount": 59.55
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2027-01-09 12:29:00"
  },
  {
   "id": 10001848,
@@ -2876,12 +2876,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/remote-20261017155951-9228.jpg.webp",
   "image": "https://begad.ae/uploads/products/remote-20261017155951-9228.jpg",
   "price": {
-   "amount": 63.7,
-   "amount_with_tax": 63.7,
-   "compare_at_amount": 85.02
+   "amount": 50.96,
+   "amount_with_tax": 50.96,
+   "compare_at_amount": 63.7
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2027-01-09 12:29:00"
  },
  {
   "id": 10001847,
@@ -2908,12 +2908,12 @@ const catalogProducts = [
   "thumb": "https://begad.ae/uploads/thumbs/w400/products/gallery-20261124173455-5368.jpg.webp",
   "image": "https://begad.ae/uploads/products/gallery-20261124173455-5368.jpg",
   "price": {
-   "amount": 85.1,
-   "amount_with_tax": 85.1,
-   "compare_at_amount": 100.9
+   "amount": 51.06,
+   "amount_with_tax": 51.06,
+   "compare_at_amount": 85.1
   },
   "in_stock": true,
-  "deal_ends_at": ""
+  "deal_ends_at": "2027-01-09 12:29:00"
  },
  {
   "id": 10001735,
